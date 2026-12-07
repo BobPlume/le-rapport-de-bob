@@ -216,12 +216,12 @@
 .back-top:hover, .back-top:focus-visible{background:var(--lien);color:#fff;outline:2px solid var(--or-ville);outline-offset:2px}
 .back-top[hidden]{display:none}
 /* Accueil */
-body.page-accueil, body.page-timeline{
+body.page-accueil, body.page-timeline, body.page-joindre{
   margin:0;background:var(--gris-fond);color:var(--encre);
   font-family:var(--font-serif);font-size:17px;line-height:1.55;
 }
-body.page-accueil a, body.page-timeline a{color:var(--lien);text-underline-offset:.15em}
-body.page-accueil a:hover, body.page-timeline a:hover{color:var(--bleu)}
+body.page-accueil a, body.page-timeline a, body.page-joindre a{color:var(--lien);text-underline-offset:.15em}
+body.page-accueil a:hover, body.page-timeline a:hover, body.page-joindre a:hover{color:var(--bleu)}
 .feuille-site{
   max-width:60rem;margin:0 auto;background:var(--gris);
   padding:1.25rem clamp(1rem,3vw,2.25rem) 3rem;min-height:70vh;
@@ -379,3 +379,28 @@ body.page-accueil a:hover, body.page-timeline a:hover{color:var(--bleu)}
   margin:.45rem 0 0;font-size:.88rem;color:var(--second);line-height:1.45;max-width:46rem;
 }
 .actions-filtres{margin:.4rem 0 0;}
+
+/* Nous joindre */
+.nous-joindre{
+  margin:1.75rem 0 0;
+  padding:1.15rem 0 0;
+  border-top:3px solid var(--bleu);
+}
+.nous-joindre h1, .nous-joindre h2{
+  font-family:var(--font-display);font-weight:900;color:var(--bleu);
+  margin:0 0 .65rem;line-height:1.15;
+}
+.nous-joindre h2{font-size:1.5rem;}
+.page-joindre .nous-joindre{margin-top:0;padding-top:.25rem;border-top:0;}
+.page-joindre .nous-joindre h1{font-size:clamp(1.85rem,4.5vw,2.6rem);}
+.nous-joindre p{margin:0 0 .85rem;max-width:38rem;}
+.nous-joindre-coord{
+  display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;
+  margin:0 !important;
+}
+.nous-joindre-coord a{
+  display:inline-flex;align-items:center;min-height:44px;
+  font-family:var(--font-sans);font-weight:700;font-size:1.05rem;
+  overflow-wrap:anywhere;
+}
+.pied-contact{margin-top:1.5rem;}
