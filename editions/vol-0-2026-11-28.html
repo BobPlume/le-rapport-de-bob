@@ -875,11 +875,14 @@ details[open] > summary .etat-masquer { display: inline; }
     <p class="devise">Je me souviens d’espoir</p>
   </a>
   <nav class="vol-tl" aria-label="Ligne du temps des volumes">
-    <ol>
+    <div class="vol-tl-hier"><details class="vol-tl-groupe"><summary class="" title="Au-delà d’hier : volumes historiques à numéro négatif"><span class="dot dash" aria-hidden="true"></span><span class="num">Au-delà d’hier</span><span class="quand">à venir</span></summary><div class="vol-tl-panel" role="region" aria-label="Volumes historiques, Au-delà d’hier"><p>Aucun volume historique n’est encore paru. Les volumes à numéro négatif (le Vol. −1 : un retour en arrière d’un an, dix ans, vingt ans et davantage) s’afficheront ici dès leur publication, prévue dimanche.</p><p>Ce point n’ouvre pas une page vide : il sert à regrouper ces éditions dès qu’elles existent.</p></div></details></div>
+    <div class="vol-tl-scroll">
+      <ol>
       <li><a href="../editions/vol-0-2026-11-28.html" class="is-current" aria-current="page"><span class="dot" aria-hidden="true"></span><span class="num">Vol. 0</span><time datetime="2026-11-28">28 nov. 2026</time></a></li><li><a href="../editions/vol-1-2026-12-05.html"><span class="dot" aria-hidden="true"></span><span class="num">Vol. 1</span><time datetime="2026-12-05">5 déc. 2026</time></a></li><li><span class="vol-tl-future"><span class="dot" aria-hidden="true"></span><span class="num">À suivre</span><span class="quand">prochaines parutions</span></span></li>
-    </ol>
+      </ol>
+    </div>
   </nav>
-  <p class="vol-tl-note">Choisissez un volume par sa date de parution. Les volumes historiques (numéros négatifs) s’y ajoutent dès qu’ils paraissent.</p>
+  <p class="vol-tl-note">Choisissez un volume par sa date de parution. « Au-delà d’hier », au début de la ligne, regroupe les volumes historiques.</p>
   <div class="site-nav">
     <a href="../index.html">Accueil</a>
     <a href="../timeline.html">Ligne du temps des articles</a>
@@ -892,7 +895,7 @@ details[open] > summary .etat-masquer { display: inline; }
 </header>
 <!-- site-chrome:fin -->
 
-  <div class="feuille" id="contenu">
+<div class="feuille" id="contenu">
     <header class="nameplate">
       <div class="bande">
         <div class="filet-or-double" aria-hidden="true"></div>
@@ -1587,7 +1590,7 @@ details[open] > summary .etat-masquer { display: inline; }
 <nav class="vol-pager" aria-label="Volumes précédent et suivant"><span class="manque"></span><a rel="next" href="../editions/vol-1-2026-12-05.html">Vol. 1, 5 déc. 2026 →</a></nav>
 <!-- site-pager:fin -->
 
-  </div>
+</div>
 <!-- site-haut:debut -->
 <button type="button" class="back-top" hidden>Haut</button>
 <!-- site-haut:fin -->
