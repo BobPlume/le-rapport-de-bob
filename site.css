@@ -512,3 +512,29 @@ body.page-accueil a:hover, body.page-timeline a:hover, body.page-joindre a:hover
 }
 .profil-liens a{min-height:44px;display:inline-flex;align-items:center;}
 .langue-art{font-family:var(--font-sans);font-weight:700;font-size:.78rem;letter-spacing:.04em;}
+
+/* Poèmes du profil */
+.poeme{
+  font-family:var(--font-serif);
+  font-style:italic;
+  font-weight:400;
+  font-size:1.08rem;
+  line-height:1.85;
+  color:var(--bleu);
+  max-width:34rem;
+  margin:.2rem 0 .4rem;
+}
+.poeme .strophe{margin:0 0 1.15rem;}
+.poeme-signature{
+  margin:1.35rem 0 .2rem;
+  font-family:var(--font-serif);
+  font-style:italic;
+  font-size:1.2rem;
+  color:var(--or-fonce);
+}
+
+/* Le libellé long du profil ne doit pas chevaucher la recherche sur petit écran. */
+@media (max-width:719px){
+  .site-nav a{max-width:100%;}
+  .site-search{flex:1 1 100%;max-width:none;margin-left:0;}
+}
