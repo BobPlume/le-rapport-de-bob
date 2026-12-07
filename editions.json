@@ -5,7 +5,8 @@
     "date_fr": "5 décembre 2026",
     "semaine": "du 29 novembre au 5 décembre 2026",
     "fichier": "editions/vol-1-2026-12-05.html",
-    "description": "Vol. 1 · semaine du 29 novembre au 5 décembre 2026 : faits divers, culture, science et IA, puis ce qui a avancé et reculé pour l’indépendance du Québec."
+    "description": "Vol. 1 · semaine du 29 novembre au 5 décembre 2026 : faits divers, culture, science et IA, puis ce qui a avancé et reculé pour l’indépendance du Québec.",
+    "historique": false
   },
   {
     "vol": 0,
@@ -13,6 +14,7 @@
     "date_fr": "28 novembre 2026",
     "semaine": "du 22 au 28 novembre 2026",
     "fichier": "editions/vol-0-2026-11-28.html",
-    "description": "Vol. 0 (numéro rétrospectif) : faits divers, culture, science et IA du 22 au 28 novembre 2026, puis l’indépendance du Québec."
+    "description": "Vol. 0 (numéro rétrospectif) : faits divers, culture, science et IA du 22 au 28 novembre 2026, puis l’indépendance du Québec.",
+    "historique": false
   }
 ]
