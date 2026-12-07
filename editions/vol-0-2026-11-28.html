@@ -869,11 +869,14 @@ details[open] > summary .etat-masquer { display: inline; }
 <!-- site-chrome:debut -->
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 <header class="site-header">
+  <div class="site-top">
   <a class="site-brand" href="../index.html">
     <img src="../logo.png" width="96" height="96" alt="">
     <span class="nom"><span class="l1">Le rapport</span><span class="l2">de Bob</span></span>
     <p class="devise">Je me souviens d’espoir</p>
   </a>
+  <nav class="langues" aria-label="Langue"><a href="../editions/vol-0-2026-11-28.html" lang="fr" hreflang="fr" aria-current="true" title="Français">FR</a><span class="sep" aria-hidden="true">/</span><a href="../index-en.html" lang="en" hreflang="en" title="English">EN</a></nav>
+  </div>
   <nav class="vol-tl" aria-label="Ligne du temps des volumes">
     <div class="vol-tl-hier"><details class="vol-tl-groupe"><summary class="" title="Au-delà d’hier : volumes historiques à numéro négatif"><span class="dot dash" aria-hidden="true"></span><span class="num">Au-delà d’hier</span><span class="quand">à venir</span></summary><div class="vol-tl-panel" role="region" aria-label="Volumes historiques, Au-delà d’hier"><p>Aucun volume historique n’est encore paru. Les volumes à numéro négatif (le Vol. −1 : un retour en arrière d’un an, dix ans, vingt ans et davantage) s’afficheront ici dès leur publication, prévue dimanche.</p><p>Ce point n’ouvre pas une page vide : il sert à regrouper ces éditions dès qu’elles existent.</p></div></details></div>
     <div class="vol-tl-scroll">
@@ -883,9 +886,10 @@ details[open] > summary .etat-masquer { display: inline; }
     </div>
   </nav>
   <p class="vol-tl-note">Choisissez un volume par sa date de parution. « Au-delà d’hier », au début de la ligne, regroupe les volumes historiques.</p>
-  <div class="site-nav">
+  <div class="site-nav" aria-label="Site">
     <a href="../index.html">Accueil</a>
     <a href="../timeline.html">Ligne du temps des articles</a>
+    <a href="../profil.html">Profil de Bob</a>
     <a href="../nous-joindre.html">Nous joindre</a>
     <form class="site-search" action="../timeline.html" method="get" role="search">
       <label class="visually-hidden" for="q-site">Rechercher dans les articles</label>
@@ -895,6 +899,9 @@ details[open] > summary .etat-masquer { display: inline; }
   </div>
 </header>
 <!-- site-chrome:fin -->
+<!-- site-langue:debut -->
+<nav class="lien-langue-edition" aria-label="Langue de l’édition"><span aria-current="true" lang="fr">Français</span><span class="sep" aria-hidden="true">·</span><span class="indispo" lang="en">English — à venir</span></nav>
+<!-- site-langue:fin -->
 
 <div class="feuille" id="contenu">
     <header class="nameplate">
@@ -1590,9 +1597,6 @@ details[open] > summary .etat-masquer { display: inline; }
 <!-- site-joindre:debut -->
 <section class="nous-joindre" aria-labelledby="nous-joindre-titre"><h2 id="nous-joindre-titre">Nous joindre</h2><p>Si vous avez un article que vous voulez publier, ou des corrections et des suggestions à faire, envoyez un courriel à l’adresse suivante.</p><p class="nous-joindre-coord"><a class="nous-joindre-courriel" href="mailto:bobplume@courriel.com">bobplume@courriel.com</a><a class="nous-joindre-x" href="https://x.com/robertplume" rel="noopener noreferrer">@robertplume</a></p></section>
 <!-- site-joindre:fin -->
-<!-- site-pager:debut -->
-<nav class="vol-pager" aria-label="Volumes précédent et suivant"><span class="manque"></span><a rel="next" href="../editions/vol-1-2026-12-05.html">Vol. 1, 5 déc. 2026 →</a></nav>
-<!-- site-pager:fin -->
 
 </div>
 <!-- site-haut:debut -->

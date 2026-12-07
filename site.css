@@ -404,3 +404,111 @@ body.page-accueil a:hover, body.page-timeline a:hover, body.page-joindre a:hover
   overflow-wrap:anywhere;
 }
 .pied-contact{margin-top:1.5rem;}
+
+/* Sélecteur FR / EN, discret, dans l’en-tête */
+.site-top{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+}
+.site-top .site-brand{flex:1 1 auto;min-width:0;}
+.langues{
+  flex:0 0 auto;
+  display:flex;align-items:center;gap:.15rem;
+  padding:.2rem clamp(.75rem,3vw,1.5rem) .2rem 0;
+  font-family:var(--font-sans);font-size:.75rem;letter-spacing:.08em;font-weight:700;
+}
+.langues a{
+  color:var(--gris);text-decoration:none;
+  min-height:44px;min-width:2.2rem;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+.langues a[aria-current="true"]{
+  color:var(--or-ville);
+  text-decoration:underline;text-underline-offset:.22em;
+}
+.langues a:hover, .langues a:focus-visible{color:var(--or-ville);outline:2px solid var(--or-ville);outline-offset:2px;}
+.langues .sep{color:rgba(225,226,228,.7);}
+
+/* Lien FR / EN entre les deux versions d’une édition */
+.lien-langue-edition{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .6rem;
+  margin:0;padding:.45rem clamp(.75rem,3vw,1.5rem);
+  background:var(--bleu);color:var(--gris);
+  border-top:1px solid rgba(255,179,43,.35);
+  font-family:var(--font-sans);font-size:.82rem;font-weight:600;
+}
+.lien-langue-edition a{color:var(--gris);text-decoration:underline;text-underline-offset:.15em;min-height:44px;display:inline-flex;align-items:center;}
+.lien-langue-edition a:hover, .lien-langue-edition a:focus-visible{color:var(--or-ville);outline:2px solid var(--or-ville);outline-offset:2px;}
+.lien-langue-edition [aria-current="true"]{color:var(--or-ville);}
+.lien-langue-edition .indispo{color:rgba(225,226,228,.75);font-weight:400;}
+.lien-langue-edition .sep{color:rgba(225,226,228,.7);}
+
+/* Profil de Bob */
+.profil-tete{
+  display:grid;gap:1rem 1.5rem;
+  margin:0 0 1.25rem;
+}
+@media (min-width:720px){
+  .profil-tete{grid-template-columns:minmax(12rem,18rem) 1fr;align-items:center;}
+}
+.profil-portrait{margin:0;}
+.profil-portrait img{
+  display:block;width:100%;height:auto;
+  border:2px solid var(--bleu);
+}
+.profil-intro h1{
+  margin:0 0 .35rem;
+  font-family:var(--font-display);font-weight:900;
+  font-size:clamp(2rem,5vw,3.2rem);
+  color:var(--bleu);line-height:1.05;
+}
+.profil-alias{
+  margin:0;font-family:var(--font-serif);font-style:italic;color:var(--or-fonce);font-size:1.1rem;
+}
+.profil-bloc{
+  border-top:1px solid var(--bleu);
+  margin:0;
+}
+.profil-bloc:last-of-type{border-bottom:1px solid var(--bleu);}
+.profil-bloc > summary{
+  list-style:none;cursor:pointer;
+  min-height:44px;
+  display:flex;align-items:center;justify-content:space-between;gap:.75rem;
+  padding:.7rem .1rem;
+  font-family:var(--font-display);font-weight:700;
+  font-size:1.35rem;color:var(--bleu);
+}
+.profil-bloc > summary::-webkit-details-marker{display:none;}
+.profil-bloc > summary::after{
+  content:"+";
+  font-family:var(--font-sans);font-weight:700;font-size:1.2rem;color:var(--or-fonce);
+}
+.profil-bloc[open] > summary::after{content:"–";}
+.profil-bloc > summary:hover, .profil-bloc > summary:focus-visible{outline:2px solid var(--bleu);outline-offset:2px;}
+.profil-corps{padding:0 .1rem 1rem;}
+.profil-corps p{margin:0 0 .75rem;max-width:42rem;}
+.profil-corps ul{margin:.2rem 0 .8rem;padding-left:1.2rem;max-width:42rem;}
+.profil-corps li{margin:.2rem 0;}
+.journal-profil{list-style:none;margin:0;padding:0;}
+.journal-profil li{
+  display:grid;gap:.15rem .9rem;
+  padding:.55rem 0;border-top:1px solid var(--filet);
+}
+@media (min-width:640px){
+  .journal-profil li{grid-template-columns:12rem 1fr;align-items:baseline;}
+}
+.journal-profil time{
+  font-family:var(--font-sans);font-weight:700;font-size:.85rem;
+  letter-spacing:.04em;color:var(--or-fonce);
+}
+.profil-signature{
+  margin:1.6rem 0 .4rem;
+  font-family:var(--font-serif);font-style:italic;
+  font-size:1.25rem;color:var(--or-fonce);
+}
+.profil-liens{
+  display:flex;flex-wrap:wrap;gap:.2rem 1.25rem;
+  margin:.4rem 0 0;
+  font-family:var(--font-sans);font-weight:700;
+}
+.profil-liens a{min-height:44px;display:inline-flex;align-items:center;}
+.langue-art{font-family:var(--font-sans);font-weight:700;font-size:.78rem;letter-spacing:.04em;}

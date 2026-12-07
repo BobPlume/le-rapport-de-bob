@@ -42,7 +42,7 @@
   function initTimeline() {
     var cont = document.getElementById("axe-articles");
     if (!cont) return;
-    var etat = { section: "tous", q: "", epoque: "", debut: "", fin: "", auteur: "", entite: "", orientation: "" };
+    var etat = { section: "tous", q: "", epoque: "", debut: "", fin: "", auteur: "", entite: "", orientation: "", langue: "" };
     var params = new URLSearchParams(window.location.search);
     if (params.get("section") && LIBELLES[params.get("section")]) etat.section = params.get("section");
     if (params.get("q")) etat.q = params.get("q");
@@ -52,6 +52,7 @@
     if (params.get("auteur")) etat.auteur = params.get("auteur");
     if (params.get("entite")) etat.entite = params.get("entite");
     if (params.get("orientation")) etat.orientation = params.get("orientation");
+    if (params.get("langue") === "fr" || params.get("langue") === "en") etat.langue = params.get("langue");
     var champ = document.querySelector(".site-search input, #q-site, #recherche-articles");
     if (champ && etat.q) champ.value = etat.q;
 
@@ -106,19 +107,20 @@
     }
     if (d1) d1.addEventListener("change", datesChangees);
     if (d2) d2.addEventListener("change", datesChangees);
-    ["filtre-auteur", "filtre-entite", "filtre-orientation"].forEach(function (id) {
+    ["filtre-auteur", "filtre-entite", "filtre-orientation", "filtre-langue"].forEach(function (id) {
       var el = document.getElementById(id);
       if (!el) return;
       el.addEventListener("change", function () {
         if (id === "filtre-auteur") etat.auteur = el.value;
         if (id === "filtre-entite") etat.entite = el.value;
         if (id === "filtre-orientation") etat.orientation = el.value;
+        if (id === "filtre-langue") etat.langue = el.value;
         rendre(cont, donnees, etat, champ);
       });
     });
     var reset = document.getElementById("reset-filtres");
     if (reset) reset.addEventListener("click", function () {
-      etat = { section: "tous", q: etat.q, epoque: "", debut: "", fin: "", auteur: "", entite: "", orientation: "" };
+      etat = { section: "tous", q: etat.q, epoque: "", debut: "", fin: "", auteur: "", entite: "", orientation: "", langue: "" };
       syncForm(etat);
       rendre(cont, donnees, etat, champ);
     });
@@ -192,6 +194,8 @@
     if (a) a.value = etat.auteur || "";
     if (e) e.value = etat.entite || "";
     if (o) o.value = etat.orientation || "";
+    var lg = document.getElementById("filtre-langue");
+    if (lg) lg.value = etat.langue || "";
   }
 
   function normaliser(s) {
@@ -224,6 +228,8 @@
       if (etat.auteur && (a.auteur || "Non indiqué") !== etat.auteur) return false;
       if (etat.entite && (a.entite || "Non indiqué") !== etat.entite) return false;
       if (etat.orientation && (a.orientation || "Non précisée") !== etat.orientation) return false;
+      if (etat.langue === "fr" && a.langue === "en") return false;
+      if (etat.langue === "en" && a.langue !== "en" && !a.url_en) return false;
       if (!q) return true;
       var tas = [a.titre, a.resume, a.source, a.date_affichee, a.section_libelle, a.vol_label, a.auteur, a.entite].join(" ");
       return normaliser(tas).indexOf(q) !== -1;
@@ -279,10 +285,16 @@
     if (a.orientation && a.orientation !== "Non précisée") {
       ori = " · orientation : " + echap(a.orientation);
     }
+    var langInd = "";
+    if (a.langue === "en") {
+      langInd = " · <span class='langue-art' lang='en'>English</span>";
+    } else if (a.url_en) {
+      langInd = " · <span class='langue-art' lang='fr'>Français</span> · <a class='langue-art' href='" + echap(a.url_en) + "' lang='en' hreflang='en'>English</a>";
+    }
     return (
       "<li><time class='quand' datetime='" + echap(a.date_iso || "") + "'>" + echap(a.date_affichee) + "</time>" +
       "<a class='titre-art' href='" + echap(a.url) + "'>" + echap(a.titre) + "</a>" +
-      "<span class='meta-art'>" + echap(a.section_libelle) + " · " + echap(a.vol_label) + orig + "</span>" +
+      "<span class='meta-art'>" + echap(a.section_libelle) + " · " + echap(a.vol_label) + orig + langInd + "</span>" +
       "<span class='meta-art'>Auteur : " + qui + " · Publié par : " + ent + ori + "</span>" +
       "<span class='liens-art'><a href='" + echap(a.url) + "'>Lire dans l’édition</a>" + src + "</span></li>"
     );
