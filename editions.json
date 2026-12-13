@@ -1,5 +1,16 @@
 [
   {
+    "vol": -1,
+    "date": "2026-12-13",
+    "date_fr": "13 décembre 2026",
+    "semaine": "du 6 au 12 décembre 2026",
+    "fichier": "editions/vol-moins-1-2026-12-13.html",
+    "historique": true,
+    "description": "Vol. -1, édition historique : la semaine du 6 au 12 décembre revue en 2025, 2015, 2005, 1975 et au-delà, surtout au Québec.",
+    "fichier_en": "editions/vol-moins-1-2026-12-13-en.html",
+    "description_en": "Vol. -1, historical edition: the week of December 6 to 12 revisited in 2025, 2015, 2005, 1975 and beyond, mostly in Quebec."
+  },
+  {
     "vol": 2,
     "date": "2026-12-12",
     "date_fr": "12 décembre 2026",
