@@ -138,6 +138,248 @@
 <button type="button" class="back-top" hidden>Haut</button>
 <!-- site-haut:fin -->
 
+  <!-- art-boutons:debut -->
+<style>
+/* Boutons sous chaque article : copier le lien et J’aime. */
+.art-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.7rem 0 .1rem;clear:both}
+.art-actions .art-btn{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  min-height:44px;min-width:44px;padding:.3rem .7rem;margin:0;
+  border:1px solid #001F6B;border-radius:3px;background:transparent;color:#001F6B;
+  font-family:"Source Sans 3","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:.85rem;font-weight:600;line-height:1.2;
+  cursor:pointer;box-shadow:none;-webkit-appearance:none;appearance:none;text-decoration:none}
+.art-actions .art-btn:hover{background:rgba(0,31,107,.08);color:#0043F0;border-color:#0043F0}
+.art-actions .art-btn:focus-visible{outline:3px solid #6E4E00;outline-offset:2px}
+.art-actions .art-ico{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.art-actions .art-coeur{fill:none}
+.art-actions .art-jaime[aria-pressed="true"]{background:#001F6B;color:#E1E2E4;border-color:#001F6B}
+.art-actions .art-jaime[aria-pressed="true"]:hover{background:#001F6B;color:#fff}
+.art-actions .art-jaime[aria-pressed="true"] .art-coeur{fill:currentColor}
+.art-actions .art-compte{font-variant-numeric:tabular-nums;min-width:1ch}
+.art-actions .art-partage.is-copie{border-color:#6E4E00;color:#6E4E00}
+.art-actions .art-statut{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.en-bref-item .art-actions{margin-top:.45rem}
+.en-bref-item .art-actions .art-btn{font-size:.8rem;padding:.25rem .55rem}
+.liens-art .art-actions{display:inline-flex;margin:.15rem 0 0 .1rem;vertical-align:middle}
+.liens-art .art-actions .art-btn{min-height:40px;font-size:.82rem}
+@media (prefers-reduced-motion:no-preference){.art-actions .art-btn{transition:background-color .15s,color .15s}}
+@media print{.art-actions{display:none!important}}
+</style>
+<script>
+/* Boutons sous chaque article : copier le lien (ou partager sur mobile) et J’aime (événements GoatCounter). */
+(function () {
+  "use strict";
+  var SITE = "https://bobplume.github.io/le-rapport-de-bob/";
+  var GC = "https://bobplume.goatcounter.com/counter/";
+  var PREFIXE = "bob-jaime:";
+  var T = {
+    fr: { copier: "Copier le lien", copie: "Lien copié !", echec: "Copie impossible",
+          copierAria: "Copier le lien de l’article : ", jaime: "J’aime",
+          jaimeAria: "J’aime l’article : ", aimeAria: "Vous aimez déjà cet article : ", n1: " mention J’aime", n: " mentions J’aime" },
+    en: { copier: "Copy link", copie: "Link copied!", echec: "Couldn’t copy",
+          copierAria: "Copy link to article: ", jaime: "Like",
+          jaimeAria: "Like this article: ", aimeAria: "You already like this article: ", n1: " like", n: " likes" }
+  };
+  var ICO_LIEN = '<svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>';
+  var ICO_COEUR = '<svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg>';
+
+  function lire(cle) { try { return window.localStorage.getItem(cle); } catch (e) { return null; } }
+  function ecrire(cle, v) { try { window.localStorage.setItem(cle, v); } catch (e) {} }
+
+  /* ---------- Copier le lien ---------- */
+  function lienArticle(ancre, chemin) {
+    /* Toujours l’URL publique de l’édition (balise canonical), même en aperçu local. */
+    var base = "";
+    if (chemin) {
+      base = SITE + chemin.replace(/^\.?\//, "");
+    } else {
+      var c = document.querySelector('link[rel="canonical"]');
+      if (c && c.href) base = c.href;
+      else if (/^https?:$/.test(location.protocol)) base = location.origin + location.pathname;
+      else base = SITE + location.pathname.split("/").slice(-2).join("/");
+    }
+    base = base.split("#")[0].split("?")[0];
+    return base + "#" + ancre;
+  }
+  function copierTexte(txt) {
+    return new Promise(function (ok, ko) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext !== false) {
+        navigator.clipboard.writeText(txt).then(ok, function () { copierSecours(txt) ? ok() : ko(); });
+      } else {
+        copierSecours(txt) ? ok() : ko();
+      }
+    });
+  }
+  function copierSecours(txt) {
+    var ta = document.createElement("textarea");
+    ta.value = txt; ta.setAttribute("readonly", ""); ta.setAttribute("aria-hidden", "true");
+    ta.style.position = "fixed"; ta.style.top = "0"; ta.style.left = "-9999px"; ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    var actif = document.activeElement;
+    var ok = false;
+    try { ta.select(); ta.setSelectionRange(0, txt.length); ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    if (actif && actif.focus) { try { actif.focus(); } catch (e) {} }
+    return ok;
+  }
+  function estMobile() {
+    try { return !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches); } catch (e) { return false; }
+  }
+  function annoncer(bloc, msg) {
+    var s = bloc.querySelector(".art-statut");
+    if (s) { s.textContent = ""; setTimeout(function () { s.textContent = msg; }, 30); }
+  }
+  function confirmer(btn, bloc, t, msg) {
+    var lab = btn.querySelector(".art-partage-txt");
+    if (btn._minuteur) clearTimeout(btn._minuteur);
+    if (lab) lab.textContent = msg;
+    btn.classList.toggle("is-copie", msg === t.copie);
+    annoncer(bloc, msg);
+    btn._minuteur = setTimeout(function () {
+      if (lab) lab.textContent = t.copier;
+      btn.classList.remove("is-copie");
+    }, 2000);
+  }
+  function surPartage(btn) {
+    var bloc = btn.closest(".art-actions");
+    var t = T[bloc.getAttribute("data-langue") === "en" ? "en" : "fr"];
+    var url = lienArticle(bloc.getAttribute("data-ancre"), bloc.getAttribute("data-chemin"));
+    var titre = bloc.getAttribute("data-titre") || document.title;
+    var copier = function () {
+      copierTexte(url).then(function () { confirmer(btn, bloc, t, t.copie); },
+                           function () { confirmer(btn, bloc, t, t.echec); });
+    };
+    if (estMobile() && typeof navigator.share === "function") {
+      var p;
+      try { p = navigator.share({ title: titre, url: url }); } catch (e) { p = null; }
+      if (p && p.then) {
+        p.then(function () {}, function (err) { if (!err || err.name !== "AbortError") copier(); });
+        return;
+      }
+    }
+    copier();
+  }
+
+  /* ---------- J’aime ---------- */
+  var compteurPublic = null; /* promesse : true si l’API publique répond, false sinon */
+  function apiPubliqueActive() {
+    if (compteurPublic) return compteurPublic;
+    compteurPublic = new Promise(function (res) {
+      if (typeof fetch !== "function") { res(false); return; }
+      fetch(GC + "TOTAL.json", { credentials: "omit" })
+        .then(function (r) { res(!!r.ok); }, function () { res(false); });
+    });
+    return compteurPublic;
+  }
+  function nombre(v) {
+    var n = parseInt(String(v == null ? "" : v).replace(/[^\d]/g, ""), 10);
+    return isNaN(n) ? null : n;
+  }
+  function lireCompteur(chemin) {
+    return fetch(GC + encodeURIComponent(chemin) + ".json", { credentials: "omit" }).then(function (r) {
+      if (r.status === 404) return 0; /* aucun événement encore enregistré */
+      if (!r.ok) return null;
+      return r.json().then(function (j) { return nombre(j && j.count); }, function () { return null; });
+    }, function () { return null; });
+  }
+  function cleLike(bloc) { return PREFIXE + bloc.getAttribute("data-edition") + "/" + bloc.getAttribute("data-ancre"); }
+  function cheminLike(bloc) { return "like/" + bloc.getAttribute("data-edition") + "/" + bloc.getAttribute("data-ancre"); }
+  function afficherJaime(bloc) {
+    var btn = bloc.querySelector(".art-jaime");
+    if (!btn) return;
+    var t = T[bloc.getAttribute("data-langue") === "en" ? "en" : "fr"];
+    var aime = lire(cleLike(bloc)) === "1" || !!bloc._aimeSansStockage;
+    var distant = bloc._distant;
+    var n = (typeof distant === "number") ? Math.max(distant, aime ? 1 : 0) : (aime ? 1 : 0);
+    if (bloc._plus) n += bloc._plus;
+    btn.setAttribute("aria-pressed", aime ? "true" : "false");
+    var c = btn.querySelector(".art-compte");
+    if (c) c.textContent = String(n);
+    var titre = bloc.getAttribute("data-titre") || "";
+    btn.setAttribute("aria-label", (aime ? t.aimeAria : t.jaimeAria) + titre + " (" + n + (n > 1 ? t.n : t.n1) + ")");
+  }
+  function chargerCompteur(bloc) {
+    apiPubliqueActive().then(function (actif) {
+      if (!actif) { bloc._distant = null; afficherJaime(bloc); return; }
+      lireCompteur(cheminLike(bloc)).then(function (n) { bloc._distant = n; afficherJaime(bloc); });
+    });
+  }
+  function surJaime(btn) {
+    var bloc = btn.closest(".art-actions");
+    var cle = cleLike(bloc);
+    if (lire(cle) === "1" || bloc._aimeSansStockage) { afficherJaime(bloc); return; } /* une seule mention par navigateur */
+    ecrire(cle, "1");
+    if (lire(cle) !== "1") bloc._aimeSansStockage = true;
+    var avant = (typeof bloc._distant === "number") ? bloc._distant : 0;
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({ path: cheminLike(bloc), title: "J’aime · " + (bloc.getAttribute("data-titre") || bloc.getAttribute("data-ancre")), event: true });
+      }
+    } catch (e) { /* bloqueur de pub ou GoatCounter absent : le J’aime reste local */ }
+    if (typeof bloc._distant === "number" && bloc._distant === avant) bloc._plus = 1;
+    afficherJaime(bloc);
+  }
+
+  /* ---------- Mise en place ---------- */
+  function boutonsTimeline(li, a) {
+    if (li.querySelector(".art-actions")) return;
+    var url = a.langue === "en" && a.url_en && li.querySelector('a.langue-art[lang="en"]') ? a.url_en : (a.url || "");
+    var i = url.indexOf("#");
+    if (i < 0) return;
+    var chemin = url.slice(0, i), ancre = url.slice(i + 1);
+    var lang = a.langue === "en" ? "en" : "fr";
+    var t = T[lang];
+    var span = document.createElement("span");
+    span.className = "art-actions art-actions-tl";
+    span.setAttribute("data-ancre", ancre);
+    span.setAttribute("data-chemin", chemin);
+    span.setAttribute("data-langue", lang);
+    span.setAttribute("data-titre", a.titre || "");
+    span.innerHTML = '<button type="button" class="art-btn art-partage">' + ICO_LIEN +
+      '<span class="art-partage-txt">' + t.copier + '</span></button><span class="art-statut" role="status" aria-live="polite"></span>';
+    span.querySelector(".art-partage").setAttribute("aria-label", t.copierAria + (a.titre || ""));
+    var liens = li.querySelector(".liens-art");
+    (liens || li).appendChild(span);
+  }
+  function brancherTimeline() {
+    var cont = document.getElementById("axe-articles");
+    var data = document.getElementById("articles-data");
+    if (!cont || !data) return;
+    var arts = [];
+    try { var j = JSON.parse(data.textContent); arts = j.articles || j || []; } catch (e) { arts = []; }
+    var index = {};
+    arts.forEach(function (a) { if (a.url) index[a.url] = a; if (a.url_en) index[a.url_en] = a; });
+    var garnir = function () {
+      var liens = cont.querySelectorAll("a.titre-art");
+      for (var k = 0; k < liens.length; k++) {
+        var a = index[liens[k].getAttribute("href")];
+        var li = liens[k].closest("li");
+        if (a && li) { try { boutonsTimeline(li, a); } catch (e) {} }
+      }
+    };
+    garnir();
+    if (window.MutationObserver) new MutationObserver(garnir).observe(cont, { childList: true, subtree: true });
+  }
+  function init() {
+    var blocs = document.querySelectorAll(".art-actions");
+    for (var i = 0; i < blocs.length; i++) afficherJaime(blocs[i]);
+    for (var k = 0; k < blocs.length; k++) if (blocs[k].querySelector(".art-jaime")) chargerCompteur(blocs[k]);
+    document.addEventListener("click", function (ev) {
+      var el = ev.target && ev.target.closest ? ev.target.closest(".art-actions .art-btn") : null;
+      if (!el) return;
+      ev.preventDefault();
+      try {
+        if (el.classList.contains("art-partage")) surPartage(el);
+        else if (el.classList.contains("art-jaime")) surJaime(el);
+      } catch (e) {}
+    });
+    if (document.body.classList.contains("page-timeline")) brancherTimeline();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+<!-- art-boutons:fin -->
+
   <!-- goatcounter:debut -->
 <script data-goatcounter="https://bobplume.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <!-- goatcounter:fin -->
