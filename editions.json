@@ -1,5 +1,16 @@
 [
   {
+    "vol": 3,
+    "date": "2026-12-19",
+    "date_fr": "19 décembre 2026",
+    "semaine": "du 13 au 19 décembre 2026",
+    "fichier": "editions/vol-3-2026-12-19.html",
+    "historique": false,
+    "description": "Vol. 3 · semaine du 13 au 19 décembre 2026 : C-39 sanctionnée, égalité PQ-PLQ à 32 %, nouvelles sections YouTube québécoises, James-Webb et poème de Bob.",
+    "fichier_en": "editions/vol-3-2026-12-19-en.html",
+    "description_en": "Vol. 3 · week of Dec. 13–19, 2026: Bill C-39 receives royal assent, PQ-PLQ tie at 32%, new Québec YouTube sections, James Webb and Bob's poem."
+  },
+  {
     "vol": -1,
     "date": "2026-12-13",
     "date_fr": "13 décembre 2026",
