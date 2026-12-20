@@ -11,6 +11,17 @@
     "description_en": "Vol. 3 · week of Dec. 13–19, 2026: Bill C-39 receives royal assent, PQ-PLQ tie at 32%, new Québec YouTube sections, James Webb and Bob's poem."
   },
   {
+    "vol": -2,
+    "date": "2026-12-19",
+    "date_fr": "19 décembre 2026",
+    "semaine": "du 13 au 19 décembre 2026",
+    "fichier": "editions/vol-moins-2-2026-12-19.html",
+    "historique": true,
+    "description": "Vol. -2, édition historique : la semaine du 13 au 19 décembre revue en 2025, 2016, 2006, 1976 et au-delà, surtout au Québec, sans reprendre les faits déjà parus.",
+    "fichier_en": "editions/vol-moins-2-2026-12-19-en.html",
+    "description_en": "Vol. -2, historical edition: the week of December 13 to 19 revisited in 2025, 2016, 2006, 1976 and beyond, mostly in Quebec, without repeating facts covered in earlier volumes."
+  },
+  {
     "vol": -1,
     "date": "2026-12-13",
     "date_fr": "13 décembre 2026",
