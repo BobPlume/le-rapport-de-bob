@@ -1,5 +1,14 @@
 [
   {
+    "vol": -3,
+    "date": "2026-12-26",
+    "date_fr": "26 décembre 2026",
+    "semaine": "du 20 au 26 décembre 2026",
+    "fichier": "editions/vol-moins-3-2026-12-26.html",
+    "historique": true,
+    "description": "Vol. -3, édition historique : la semaine du 20 au 26 décembre revue en 2025, 2016, 2006, 1976 et au-delà, surtout au Québec, sans reprendre les faits déjà parus."
+  },
+  {
     "vol": 3,
     "date": "2026-12-19",
     "date_fr": "19 décembre 2026",
