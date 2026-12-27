@@ -1,0 +1,1826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le rapport de Bob — Vol. 4 (English edition)</title>
+  <meta name="description" content="Vol. 4 · week of Dec. 20–26, 2026: &#x27;Maîtres chez nous&#x27; debate and Innu Nation pushback, PSPP&#x27;s upcoming Paris visit, 7-cent gas tax cut, Joshua Kutryk&#x27;s space record and 18 small Québec YouTubers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+/* Le rapport de Bob, édition du 5 décembre 2026. Identité de Cath (identite.css), couleurs de la Ville de Québec. */
+/* ==========================================================================
+   Le rapport de Bob — identité visuelle (kit de Cath)
+   Hebdomadaire, une de journal. Palettes, typographie, filets, grille.
+   ========================================================================== */
+
+/* Polices : Google Fonts (voir <link> dans le <head>). */
+
+/* -------------------------------------------------------------------------- */
+:root {
+  /* Couleurs */
+  --bleu-fleurdelise: #0043F0;
+  --bleu-nuit: #001F6B;
+  --blanc: #FFFFFF;
+  --papier: #E1E2E4;
+  --encre: #001F6B;
+  --gris-filet: #9E9E9E;
+  --gris-secondaire: #4A4F57;
+  --or-patrimoine: #6E4E00;
+
+  /* Polices */
+  --font-display: "Playfair Display", "Times New Roman", Times, serif;
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* Échelle typographique */
+  --fs-nameplate: clamp(2.65rem, 6.4vw, 4.15rem);      /* « de l’indépendance » */
+  --fs-nameplate-sm: clamp(1.85rem, 4.5vw, 3rem);      /* « Le Journal » / « du Québec » */
+  --fs-manchette: clamp(2rem, 4.4vw, 3.35rem);         /* titre d’ouverture */
+  --fs-titre-2: clamp(1.28rem, 1.9vw, 1.7rem);         /* titres secondaires */
+  --fs-chapo: clamp(1.125rem, 1.4vw, 1.35rem);
+  --fs-body: 1.0625rem;                                /* 17 px */
+  --fs-kicker: 0.75rem;                                /* 12 px, capitales espacées */
+  --fs-caption: 0.8125rem;                             /* 13 px */
+  --fs-folio: 0.8125rem;
+  --fs-motto: 0.95rem;
+
+  --lh-titre: 1.12;
+  --lh-chapo: 1.4;
+  --lh-body: 1.55;
+  --lh-legende: 1.4;
+
+  --mesure-corps: 38em;
+
+  /* Espacements */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.45rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.25rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --page-max: 72rem;
+  --page-gutter: clamp(1rem, 3vw, 2.25rem);
+  --col-gap: 1.4rem;
+
+  /* Filets */
+  --filet: 1px solid var(--gris-filet);
+  --filet-nuit: 1px solid var(--bleu-nuit);
+}
+
+/* -------------------------------------------------------------------------- */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #CCCCCC;
+  color: var(--encre);
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  font-kerning: normal;
+  font-feature-settings: "kern" 1, "liga" 1, "onum" 0;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a {
+  color: var(--bleu-fleurdelise);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+a:hover { color: var(--bleu-nuit); }
+
+/* Feuille */
+.feuille {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 1.25rem var(--page-gutter) 3.5rem;
+  background: var(--papier);
+  min-height: 100vh;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Nameplate
+   -------------------------------------------------------------------------- */
+.nameplate {
+  text-align: center;
+  padding: 0 0 1.35rem;
+  margin: 0 0 1.75rem;
+}
+
+.filet-double-mince {
+  height: 7px;
+  background:
+    linear-gradient(to bottom,
+      var(--bleu-nuit) 0 1px,
+      transparent 1px 6px,
+      var(--bleu-nuit) 6px 7px);
+}
+
+.filet-oxford {
+  height: 10px;
+  background:
+    linear-gradient(to bottom,
+      var(--bleu-nuit) 0 3px,
+      transparent 3px 9px,
+      var(--bleu-nuit) 9px 10px);
+}
+
+.nameplate-marque {
+  width: 2.85rem;
+  margin: 1.2rem auto 0.85rem;
+}
+
+.nameplate-titre {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-style: normal;
+  color: var(--bleu-nuit);
+  line-height: 1.05;
+  letter-spacing: 0;
+}
+
+.nameplate-titre .ligne-1,
+.nameplate-titre .ligne-3 {
+  display: block;
+  font-size: var(--fs-nameplate-sm);
+}
+
+.nameplate-titre .ligne-1 { letter-spacing: 0.04em; }
+
+.nameplate-titre .ligne-2 {
+  display: block;
+  font-size: var(--fs-nameplate);
+  margin: 0.02em 0 0.04em;
+}
+
+.nameplate-titre .ligne-3 {
+  letter-spacing: 0.10em;
+  margin-bottom: 1.1rem;
+}
+
+.folio {
+  margin: 0.9rem 0 0;
+  font-family: var(--font-sans);
+  font-size: var(--fs-folio);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  color: var(--bleu-nuit);
+  text-transform: none;
+}
+
+.devise {
+  margin: 0.45rem 0 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--fs-motto);
+  color: var(--gris-secondaire);
+  letter-spacing: 0.02em;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Kickers, titres, chapô, légendes
+   -------------------------------------------------------------------------- */
+.kicker {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--fs-kicker);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--or-patrimoine);
+  margin: 0 0 0.45rem;
+  line-height: 1.3;
+}
+
+/* Filet or au-dessus du kicker de section (ornement, pas seul porteur de sens) */
+.kicker--section::before,
+.kicker-filet {
+  content: "";
+  display: block;
+  width: 1.75rem;
+  height: 2px;
+  background: var(--or-patrimoine);
+  margin: 0 0 0.45rem;
+}
+
+.manchette {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-manchette);
+  line-height: var(--lh-titre);
+  color: var(--bleu-nuit);
+  letter-spacing: -0.01em;
+  text-wrap: pretty;
+  max-width: 16em;
+}
+
+.titre-2 {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-titre-2);
+  line-height: 1.2;
+  color: var(--bleu-nuit);
+  letter-spacing: -0.005em;
+  text-wrap: pretty;
+}
+
+.chapo {
+  margin: 0 0 1.35rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--fs-chapo);
+  line-height: var(--lh-chapo);
+  color: var(--bleu-nuit);
+  max-width: 48rem;
+}
+
+.chapo em,
+.chapo i { font-style: normal; } /* déjà en italique */
+
+.corps {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--encre);
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* Aligné à gauche : la justification, sans dictionnaire de césure fiable
+   sur le web, ouvre des lézardes dans les colonnes étroites. */
+.corps { text-align: left; }
+
+.corps p { margin: 0 0 0.85em; }
+.corps p:last-child { margin-bottom: 0; }
+
+/* Lettrine de l’article d’ouverture.
+   Préférer <span class="lettrine">C</span>e… : ::first-letter gère mal
+   le dégagement différent entre la 1re et la 2e ligne. */
+.lettrine {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-style: normal;
+  float: left;
+  font-size: 3.4em;
+  line-height: 0.8;
+  padding: 0.05em 0.07em 0 0;
+  margin: 0.02em 0 0 0;
+  color: var(--bleu-nuit);
+}
+
+.byline,
+.date,
+.legende,
+.meta {
+  font-family: var(--font-sans);
+  font-size: var(--fs-caption);
+  font-weight: 400;
+  color: var(--gris-secondaire);
+  letter-spacing: 0.02em;
+  line-height: var(--lh-legende);
+}
+
+.byline {
+  margin: 0 0 0.85rem;
+  font-weight: 600;
+  color: var(--bleu-nuit);
+  letter-spacing: 0.04em;
+}
+
+.legende { margin: 0.4rem 0 0; }
+
+.cadre-photo {
+  background: #e8e4d9;
+  border: 1px solid var(--gris-filet);
+  min-height: 14rem;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gris-secondaire);
+  font-family: var(--font-sans);
+  font-size: var(--fs-caption);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Grille 5 / 3 / 1 colonnes
+   -------------------------------------------------------------------------- */
+.grille-5 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: var(--col-gap);
+  row-gap: var(--space-lg);
+}
+
+.span-5 { grid-column: 1 / -1; }
+.span-4 { grid-column: span 4; }
+.span-3 { grid-column: span 3; }
+.span-2 { grid-column: span 2; }
+.span-1 { grid-column: span 1; }
+
+.grille-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--col-gap);
+  row-gap: var(--space-lg);
+}
+
+/* Filets verticaux au milieu de l’intercolonne */
+.col-filet {
+  position: relative;
+}
+
+.grille-3 > .col-filet:not(:nth-child(3n))::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: calc(var(--col-gap) / -2);
+  width: 1px;
+  background: var(--gris-filet);
+  pointer-events: none;
+}
+
+/* Une : manchette pleine largeur, lead + coulisse */
+.bloc-une {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: var(--col-gap);
+  align-items: start;
+  margin: 0 0 1.75rem;
+  padding-bottom: 1.75rem;
+  border-bottom: var(--filet);
+}
+
+.bloc-une .ouverture { grid-column: 1 / 4; }
+.bloc-une .coulisse { grid-column: 4 / 6; }
+
+/* Filet entre ouverture et coulisse */
+.bloc-une .ouverture {
+  position: relative;
+  padding-right: 0.15rem;
+}
+.bloc-une .ouverture::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: calc(var(--col-gap) / -2);
+  width: 1px;
+  background: var(--gris-filet);
+}
+
+/* Coulisse « En bref » */
+.en-bref {
+  padding-left: 0.1rem;
+}
+
+.en-bref-titre {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: var(--fs-kicker);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bleu-nuit);
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 3px solid var(--bleu-nuit);
+}
+
+.en-bref-item {
+  padding: 0.7rem 0;
+  border-bottom: var(--filet);
+}
+
+.en-bref-item:first-of-type { padding-top: 0; }
+.en-bref-item:last-child { border-bottom: 0; }
+
+.en-bref-item .titre-2 {
+  font-size: 1.05rem;
+  margin-bottom: 0.3rem;
+}
+
+.en-bref-item p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--encre);
+}
+
+/* Articles secondaires */
+.secondaires {
+  margin: 0;
+  padding: 0 0 2rem;
+}
+
+/* Pied de page sobre */
+.pied {
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+  border-top: var(--filet-nuit);
+  font-family: var(--font-sans);
+  font-size: var(--fs-caption);
+  color: var(--gris-secondaire);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Points de rupture : 5 → 3 → 1 colonnes
+   -------------------------------------------------------------------------- */
+@media (max-width: 1040px) {
+  .grille-5 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .span-4,
+  .span-3 { grid-column: 1 / -1; }
+  .span-2 { grid-column: span 1; }
+
+  .bloc-une {
+    grid-template-columns: 1fr 1fr;
+  }
+  .bloc-une .ouverture { grid-column: 1 / 2; }
+  .bloc-une .coulisse { grid-column: 2 / 3; }
+
+  .manchette { max-width: 16em; }
+}
+
+@media (max-width: 720px) {
+  .grille-5,
+  .grille-3,
+  .bloc-une {
+    grid-template-columns: 1fr;
+  }
+
+  .span-5,
+  .span-4,
+  .span-3,
+  .span-2,
+  .span-1,
+  .bloc-une .ouverture,
+  .bloc-une .coulisse {
+    grid-column: 1 / -1;
+  }
+
+  .grille-3 > .col-filet:not(:nth-child(3n))::after,
+  .bloc-une .ouverture::after {
+    display: none;
+  }
+
+  .grille-3 > .col-filet:not(:last-child),
+  .bloc-une .ouverture {
+    border-bottom: var(--filet);
+    padding-bottom: 1.5rem;
+    margin-bottom: 0.25rem;
+    padding-right: 0;
+  }
+
+  .en-bref {
+    padding-left: 0;
+    margin-top: 0.25rem;
+  }
+
+  .corps { hyphens: manual; }
+
+  .manchette { max-width: none; }
+  .nameplate-marque { width: 2.4rem; }
+}
+
+/* Impression */
+@media print {
+  body { background: var(--blanc); }
+  .feuille {
+    max-width: none;
+    box-shadow: none;
+    padding: 0;
+  }
+  a { color: inherit; text-decoration: none; }
+}
+
+
+/* Compléments de la Une (sommaire, bilan, rubriques pliables, liens). */
+.nameplate-marque {
+  display: block;
+  height: auto;
+  aspect-ratio: 78.314 / 124.5;
+}
+.sommaire {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+  font-family: var(--font-sans);
+  font-size: var(--fs-caption);
+  border-bottom: var(--filet);
+  padding: 0 0 1rem;
+  margin: 0 0 1.5rem;
+  line-height: 1.5;
+}
+.sommaire a {
+  color: var(--bleu-nuit);
+  text-decoration: none;
+}
+.sommaire a:hover { color: var(--bleu-fleurdelise); }
+.titre-2 a {
+  color: inherit;
+  text-decoration: none;
+}
+.titre-2 a:hover { color: var(--bleu-fleurdelise); }
+.lire {
+  margin-top: 0.55rem;
+  font-family: var(--font-sans);
+  font-size: var(--fs-caption);
+}
+.note {
+  margin: 1.1rem 0 0;
+  padding: 0.75rem 0 0;
+  border-top: var(--filet);
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--encre);
+}
+.note-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--fs-kicker);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bleu-nuit);
+  margin: 0 0 0.4rem;
+}
+.bilan-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--col-gap);
+  margin: 0 0 0.5rem;
+}
+.bilan-col { position: relative; }
+.bilan-col:first-child::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: calc(var(--col-gap) / -2);
+  width: 1px;
+  background: var(--gris-filet);
+}
+.bilan-col h3 {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.2;
+  color: var(--bleu-nuit);
+}
+.bilan-col ul {
+  margin: 0;
+  padding: 0 0 0 1.1rem;
+}
+.bilan-col li {
+  margin: 0 0 0.55rem;
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+.lire-aussi {
+  margin: 1.25rem 0 0;
+  padding-top: 0.85rem;
+  border-top: var(--filet);
+}
+.lire-aussi h3 {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: var(--fs-kicker);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bleu-nuit);
+}
+.lire-aussi ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lire-aussi li {
+  margin: 0 0 0.45rem;
+  padding-bottom: 0.45rem;
+  border-bottom: var(--filet);
+  font-family: var(--font-sans);
+  font-size: var(--fs-caption);
+  line-height: 1.4;
+}
+.lire-aussi li:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.lire-aussi .site { color: var(--gris-secondaire); }
+.rubrique {
+  margin: 0 0 1.75rem;
+  padding: 1.75rem 0 0;
+  border-top: var(--filet);
+}
+.rubrique-tete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin: 0 0 1rem;
+  width: 100%;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  border-radius: 0;
+  box-shadow: none;
+  list-style: none;
+}
+.rubrique-tete::-webkit-details-marker { display: none; }
+.rubrique details > summary.rubrique-tete { display: flex; }
+.rubrique-tete .titre-rubrique {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-titre-2);
+  line-height: 1.2;
+  color: var(--bleu-nuit);
+}
+.rubrique-etat {
+  font-family: var(--font-sans);
+  font-size: var(--fs-caption);
+  color: var(--gris-secondaire);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.rubrique-etat .etat-masquer { display: none; }
+details[open] > summary .etat-afficher { display: none; }
+details[open] > summary .etat-masquer { display: inline; }
+.intro-section {
+  margin: 0 0 1rem;
+  max-width: 48rem;
+}
+.opinion, .incertitudes-liste { max-width: 48rem; }
+.incertitudes-liste li { margin-bottom: 0.55rem; }
+@media (max-width: 720px) {
+  .bilan-2 { grid-template-columns: 1fr; }
+  .bilan-col:first-child::after { display: none; }
+  .bilan-col:first-child {
+    border-bottom: var(--filet);
+    padding-bottom: 1.5rem;
+    margin-bottom: 0.25rem;
+    padding-right: 0;
+  }
+}
+@media print {
+  .rubrique-etat { display: none; }
+  details:not([open]) { display: block; }
+  details:not([open]) > *:not(summary) { display: block !important; }
+}
+
+:root {
+  --or-ville: #FFB32B;
+  --bleu-bande: #001F6B;
+  --gris-bande: #E1E2E4;
+  --bleu-ville: #0043F0;
+}
+.medaillon { display: block; margin: 1.1rem auto 0.55rem; width: clamp(7.5rem, 18vw, 10rem); height: auto; border-radius: 50%; box-shadow: 0 0 0 3px var(--or-ville); }
+.medaillon-legende {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gris-bande);
+  margin: 0 0 0.9rem;
+}
+.nameplate { margin: 0 0 1.75rem; padding: 0; text-align: center; }
+.bande {
+  background: var(--bleu-bande);
+  padding: 1rem clamp(1rem, 3vw, 2rem) 1.35rem;
+}
+.filet-or-double {
+  height: 7px;
+  background: linear-gradient(to bottom, var(--or-ville) 0 1px, transparent 1px 6px, var(--or-ville) 6px 7px);
+}
+.filet-oxford-or {
+  height: 10px;
+  background: linear-gradient(to bottom, var(--or-ville) 0 3px, transparent 3px 9px, var(--or-ville) 9px 10px);
+}
+.emblemes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem clamp(1.25rem, 5vw, 3rem);
+  margin: 1.1rem 0 0.75rem;
+}
+.embleme { margin: 0; display: flex; flex-direction: column; align-items: center; }
+.embleme svg { width: 4.2rem; height: 4.2rem; display: block; }
+.embleme figcaption {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gris-bande);
+  margin-top: 0.35rem;
+}
+.bande .nameplate-titre { color: var(--or-ville); margin: 0 0 1rem; }
+.bande .nameplate-titre .ligne-1 {
+  display: block;
+  font-size: var(--fs-nameplate-sm);
+  letter-spacing: 0.06em;
+}
+.bande .nameplate-titre .ligne-2 {
+  display: block;
+  font-size: calc(var(--fs-nameplate) * 1.25);
+  margin: 0;
+  line-height: 1;
+}
+.bande .folio { color: var(--gris-bande); }
+.bande .devise { color: var(--or-ville); font-size: 1.05rem; }
+.partie {
+  margin: 0.5rem 0 1.25rem;
+  padding: 0.9rem 0 0;
+  border-top: 3px solid var(--bleu-nuit);
+}
+.partie-num {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--or-patrimoine);
+  margin: 0 0 0.25rem;
+}
+.titre-partie {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  line-height: 1.1;
+  color: var(--bleu-nuit);
+  margin: 0;
+}
+.partie-intro {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--bleu-nuit);
+  margin: 0.45rem 0 0;
+  max-width: 48rem;
+}
+.faits-divers { margin: 0 0 2.25rem; }
+.sous-rubrique {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--bleu-nuit);
+  margin: 1.75rem 0 0.35rem;
+  padding-top: 0.85rem;
+  border-top: var(--filet);
+}
+.note-sous {
+  font-family: var(--font-sans);
+  font-size: var(--fs-caption);
+  color: var(--gris-secondaire);
+  margin: 0 0 1.1rem;
+  max-width: 48rem;
+}
+.note-demain {
+  margin: 1.75rem 0 0;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--or-patrimoine);
+  background: rgba(0, 31, 107, 0.05);
+  font-size: 0.98rem;
+  line-height: 1.5;
+  max-width: 48rem;
+}
+.signature {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--bleu-nuit);
+  margin-top: 0.6rem;
+}
+.avertissement {
+  margin: 2.25rem 0 1.25rem;
+  padding: 1rem 1.25rem;
+  border-top: 3px solid var(--bleu-nuit);
+  border-bottom: 1px solid var(--bleu-nuit);
+  background: rgba(0, 31, 107, 0.06);
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  line-height: 1.5;
+  color: var(--encre);
+}
+.avertissement-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: var(--fs-kicker);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bleu-nuit);
+  margin: 0 0 0.35rem;
+}
+
+
+.poeme { font-family: var(--font-serif); font-size: 1.08rem; line-height: 1.55; max-width: 34rem; }
+.poeme p { margin: 0 0 0.9rem; }
+.poeme .vers-final { font-family: var(--font-display, 'Playfair Display', serif); font-weight: 700; color: var(--bleu-nuit); }
+.poeme-titre { font-family: 'Playfair Display', serif; font-weight: 700; color: var(--bleu-nuit); font-size: 1.25rem; margin: 0.4rem 0 0.8rem; }
+.mot-de-la-fin { margin: 1.75rem 0 1rem; max-width: 48rem; font-family: var(--font-serif); font-size: 1.04rem; line-height: 1.55; }
+.mot-de-la-fin h2 { font-family: 'Playfair Display', serif; color: var(--bleu-nuit); font-size: 1.5rem; margin: 0 0 0.6rem; }
+.cloture { text-align: center; font-family: 'Playfair Display', serif; font-weight: 700; font-style: italic; color: var(--bleu-nuit); font-size: 1.15rem; letter-spacing: 0.04em; margin: 1.4rem auto 0.4rem; }
+  </style>
+  <!-- og:debut -->
+  <link rel="canonical" href="https://bobplume.github.io/le-rapport-de-bob/editions/vol-4-2026-12-26-en.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Le rapport de Bob">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:title" content="Le rapport de Bob — Vol. 4 (English edition)">
+  <meta property="og:description" content="Vol. 4 · week of Dec. 20–26, 2026: &#x27;Maîtres chez nous&#x27; debate and Innu Nation pushback, PSPP&#x27;s upcoming Paris visit, 7-cent gas tax cut, Joshua Kutryk&#x27;s space record and 18 small Québec YouTubers.">
+  <meta property="og:url" content="https://bobplume.github.io/le-rapport-de-bob/editions/vol-4-2026-12-26-en.html">
+  <meta property="og:image" content="https://bobplume.github.io/le-rapport-de-bob/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Le rapport de Bob : logo aux emblèmes du Québec, bandeau bleu et or">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Le rapport de Bob — Vol. 4 (English edition)">
+  <meta name="twitter:description" content="Vol. 4 · week of Dec. 20–26, 2026: &#x27;Maîtres chez nous&#x27; debate and Innu Nation pushback, PSPP&#x27;s upcoming Paris visit, 7-cent gas tax cut, Joshua Kutryk&#x27;s space record and 18 small Québec YouTubers.">
+  <meta name="twitter:image" content="https://bobplume.github.io/le-rapport-de-bob/og-image.png">
+  <meta name="twitter:image:alt" content="Le rapport de Bob : logo aux emblèmes du Québec, bandeau bleu et or">
+  <!-- og:fin -->
+<!-- site-assets:debut -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+<!-- site-assets:fin -->
+</head>
+<body data-root=".." data-vol="4">
+<!-- site-chrome:debut -->
+<a class="skip-link" href="#contenu">Skip to content</a>
+<header class="site-header">
+  <div class="site-top">
+  <a class="site-brand" href="../index-en.html">
+    <img src="../logo.png" width="96" height="96" alt="">
+    <span class="nom"><span class="l1">Le rapport</span><span class="l2">de Bob</span></span>
+    <p class="devise">I remember with hope</p>
+  </a>
+  <nav class="langues" aria-label="Language"><a href="../editions/vol-4-2026-12-26.html" lang="fr" hreflang="fr" title="Français">FR</a><span class="sep" aria-hidden="true">/</span><a href="../editions/vol-4-2026-12-26-en.html" lang="en" hreflang="en" aria-current="true" title="English">EN</a></nav>
+  </div>
+  <nav class="vol-tl" aria-label="Volume timeline">
+    <div class="vol-tl-hier"><details class="vol-tl-groupe"><summary class="" title="Beyond yesterday: historical volumes with a negative number"><span class="dot dash" aria-hidden="true"></span><span class="num">Beyond yesterday</span><span class="quand">3 volumes</span></summary><div class="vol-tl-panel" role="region" aria-label="Historical volumes, Beyond yesterday"><ul><li><a href="../editions/vol-moins-3-2026-12-26-en.html"><span class="vol-n">Vol. −3 · Dec. 26, 2026</span>Vol. -3, historical edition: the week of December 20 to 26 revisited in 2025, 2016, 2006, 1976 and beyond, mostly in Quebec, without repeating facts covered in earlier volumes.</a></li><li><a href="../editions/vol-moins-2-2026-12-19-en.html"><span class="vol-n">Vol. −2 · Dec. 19, 2026</span>Vol. -2, historical edition: the week of December 13 to 19 revisited in 2025, 2016, 2006, 1976 and beyond, mostly in Quebec, without repeating facts covered in earlier volumes.</a></li><li><a href="../editions/vol-moins-1-2026-12-13-en.html"><span class="vol-n">Vol. −1 · Dec. 13, 2026</span>Vol. -1, historical edition: the week of December 6 to 12 revisited in 2025, 2015, 2005, 1975 and beyond, mostly in Quebec.</a></li></ul></div></details></div>
+    <div class="vol-tl-scroll">
+      <ol>
+      <li><a href="../editions/vol-0-2026-11-28.html"><span class="dot" aria-hidden="true"></span><span class="num">Vol. 0</span><time datetime="2026-11-28">Nov. 28, 2026</time></a></li><li><a href="../editions/vol-1-2026-12-05.html"><span class="dot" aria-hidden="true"></span><span class="num">Vol. 1</span><time datetime="2026-12-05">Dec. 5, 2026</time></a></li><li><a href="../editions/vol-2-2026-12-12-en.html"><span class="dot" aria-hidden="true"></span><span class="num">Vol. 2</span><time datetime="2026-12-12">Dec. 12, 2026</time></a></li><li><a href="../editions/vol-3-2026-12-19-en.html"><span class="dot" aria-hidden="true"></span><span class="num">Vol. 3</span><time datetime="2026-12-19">Dec. 19, 2026</time></a></li><li><a href="../editions/vol-4-2026-12-26-en.html" class="is-current" aria-current="page"><span class="dot" aria-hidden="true"></span><span class="num">Vol. 4</span><time datetime="2026-12-26">Dec. 26, 2026</time></a></li><li><span class="vol-tl-future"><span class="dot" aria-hidden="true"></span><span class="num">Coming next</span><span class="quand">upcoming editions</span></span></li>
+      </ol>
+    </div>
+  </nav>
+  <p class="vol-tl-note">Choose a volume by its publication date. “Beyond yesterday”, at the start of the line, groups the historical volumes.</p>
+  <div class="site-nav" aria-label="Site">
+    <a href="../index-en.html">Home</a>
+    <a href="../timeline.html">Article timeline</a>
+    <a href="../profile-en.html">Profile of Robert, alias Bob Plume</a>
+    <a href="../nous-joindre.html">Contact</a>
+    <form class="site-search" action="../timeline.html" method="get" role="search">
+      <label class="visually-hidden" for="q-site">Search articles</label>
+      <input type="search" id="q-site" name="q" placeholder="Search for an article" maxlength="200">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+</header>
+<!-- site-chrome:fin -->
+<!-- site-langue:debut -->
+<nav class="lien-langue-edition" aria-label="Edition language"><a href="../editions/vol-4-2026-12-26.html" lang="fr" hreflang="fr">Français</a><span class="sep" aria-hidden="true">·</span><span aria-current="true" lang="en">English</span></nav>
+<!-- site-langue:fin -->
+
+<div class="feuille" id="contenu">
+    <header class="nameplate">
+      <div class="bande">
+        <div class="filet-or-double" aria-hidden="true"></div>
+        <img class="medaillon" src="data:image/png;base64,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" width="320" height="320" alt="Cath’s logo bringing together Québec’s emblems: a snowy owl on a yellow birch branch, a blue flag iris and a small fleur-de-lis, in a blue circle">
+        <p class="nameplate-titre"><span class="ligne-1">Bob’s</span><span class="ligne-2">Report</span></p>
+        <div class="filet-oxford-or" aria-hidden="true"></div>
+        <p class="folio">Weekly · Québec · Edition of December 26, 2026 · Vol. 4</p>
+        <p class="devise">I remember with hope</p>
+      </div>
+    </header>
+
+    <main>
+      <nav class="sommaire" aria-label="In this edition">
+        <a href="#faits-divers">Local News</a>
+        <a href="#culture">Culture</a>
+        <a href="#youtube-scene">YouTube Scene</a>
+        <a href="#petits-youtubeurs">Small YouTubers</a>
+        <a href="#science-ia">Science &amp; AI</a>
+        <a href="#espace">Space</a>
+        <a href="#une">Independence</a>
+        <a href="#opinion">Bob’s Opinion</a>
+        <a href="#retour">Looking Back</a>
+      </nav>
+
+      <section class="rubrique" id="faits-divers">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Part One</p>
+              <h2 class="titre-rubrique">Local News in Québec</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+          <p class="partie-intro">Six verified stories from Sunday, December 20 to Saturday, December 26, 2026, across Québec.</p><div class="secondaires grille-3">
+        <article class="col-filet" id="fd-inondations-noel">
+          <p class="meta">Dec. 25, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2309550/meteo-pannes-pluie-neige-noel" target="_blank" rel="noopener noreferrer">Christmas Day flooding and power outages across Québec</a></h3>
+          <div class="corps"><p>Thousands of Québec households spent Christmas without power after strong winds and heavy rain brought branches down onto Hydro-Québec lines, while several communities faced holiday flooding.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="fd-inondations-noel" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Christmas Day flooding and power outages across Québec"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Christmas Day flooding and power outages across Québec"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Christmas Day flooding and power outages across Québec"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="fd-pluie-region-quebec">
+          <p class="meta">Dec. 24, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2309531/pluie-inondation-riviere-surveillance" target="_blank" rel="noopener noreferrer">Heavy rain disrupts Christmas Eve across the greater Québec City region</a></h3>
+          <div class="corps"><p>Sustained rainfall overnight from December 24 to 25 prompted close river monitoring around Québec City, with the Municipality of Lac-Beauport warning residents of flooding risks.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="fd-pluie-region-quebec" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Heavy rain disrupts Christmas Eve across the greater Québec City region"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Heavy rain disrupts Christmas Eve across the greater Québec City region"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Heavy rain disrupts Christmas Eve across the greater Québec City region"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="fd-bei-sq-centre-qc">
+          <p class="meta">Dec. 24, 2026 · Radio-Canada / CP (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2309533/homme-abattu-intervention-sq-bei-enquete" target="_blank" rel="noopener noreferrer">Centre-du-Québec: person fatally shot during SQ intervention; BEI investigates</a></h3>
+          <div class="corps"><p>Québec’s independent police watchdog (BEI) opened an investigation after a person was shot and killed during a Sûreté du Québec intervention on December 24 in Sainte-Sophie-de-Lévrard.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="fd-bei-sq-centre-qc" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Centre-du-Québec: person fatally shot during SQ intervention; BEI investigates"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Centre-du-Québec: person fatally shot during SQ intervention; BEI investigates"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Centre-du-Québec: person fatally shot during SQ intervention; BEI investigates"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="fd-faux-textos-sq">
+          <p class="meta">Dec. 23, 2026 · Vingt55 (in French)</p>
+          <h3 class="titre-2"><a href="https://vingt55.ca/faux-constats-dinfraction-par-texto-la-surete-du-quebec-appelle-a-la-vigilance/" target="_blank" rel="noopener noreferrer">Fake traffic-ticket texts: Sûreté du Québec urges vigilance</a></h3>
+          <div class="corps"><p>The Sûreté du Québec warned drivers about a wave of fraudulent text messages demanding payment for fake traffic tickets across Centre-du-Québec and other regions.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="fd-faux-textos-sq" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Fake traffic-ticket texts: Sûreté du Québec urges vigilance"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Fake traffic-ticket texts: Sûreté du Québec urges vigilance"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Fake traffic-ticket texts: Sûreté du Québec urges vigilance"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="fd-enfants-quebec">
+          <p class="meta">Dec. 22, 2026 · Noovo Info (in French)</p>
+          <h3 class="titre-2"><a href="https://www.noovo.info/nouvelles/article/deux-enfants-frappes-par-un-vehicule-dans-un-stationnement-a-quebec/" target="_blank" rel="noopener noreferrer">Two children struck by a vehicle in a Québec City parking lot</a></h3>
+          <div class="corps"><p>Two children were struck by a vehicle in a Québec City parking lot on December 22. Their injuries are not life-threatening; an 80-year-old driver was arrested at the scene by Québec City police.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="fd-enfants-quebec" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Two children struck by a vehicle in a Québec City parking lot"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Two children struck by a vehicle in a Québec City parking lot"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Two children struck by a vehicle in a Québec City parking lot"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="fd-molotov-bsl">
+          <p class="meta">Dec. 21, 2026 · La Presse (in French)</p>
+          <h3 class="titre-2"><a href="https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/cocktails-molotov-et-course-poursuite-dans-le-bas-saint-laurent.php" target="_blank" rel="noopener noreferrer">Molotov cocktails and police chase in the Bas-Saint-Laurent</a></h3>
+          <div class="corps"><p>An apparent targeted Molotov-cocktail attack on a home overnight from December 20 to 21 escalated into a stolen-vehicle chase; Sûreté du Québec officers arrested three suspects, including two minors.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="fd-molotov-bsl" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Molotov cocktails and police chase in the Bas-Saint-Laurent"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Molotov cocktails and police chase in the Bas-Saint-Laurent"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Molotov cocktails and police chase in the Bas-Saint-Laurent"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="culture">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Part Two</p>
+              <h2 class="titre-rubrique">Culture</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+          <p class="partie-intro">Holiday heritage, influencers, Québec City concerts starting January 2027 and Québec’s Twitch scene.</p><div class="secondaires grille-3">
+        <article class="col-filet" id="cul-casse-noisette">
+          <p class="meta">Dec. 23, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2308790/casse-noisette-fernand-nault-noel-patrimoine" target="_blank" rel="noopener noreferrer">The Nutcracker, Québec’s timeless holiday classic</a></h3>
+          <div class="corps"><p>Radio-Canada looks back at choreographer Fernand Nault’s legacy and how his Québec staging of The Nutcracker became an enduring holiday tradition across generations.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="cul-casse-noisette" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="The Nutcracker, Québec’s timeless holiday classic"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: The Nutcracker, Québec’s timeless holiday classic"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: The Nutcracker, Québec’s timeless holiday classic"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="cul-quebec-jazz">
+          <p class="meta">Dec. 22, 2026 · Atuvu.ca (in French)</p>
+          <h3 class="titre-2"><a href="https://atuvu.ca/magazine-culturel/nouvelles-culturelles/quebec-jazz-lance-peut-contenir-des-traces-de-jazz-en-janvier-2027" target="_blank" rel="noopener noreferrer">Québec Jazz en juin launches “Peut contenir des traces de jazz” in January 2027</a></h3>
+          <div class="corps"><p>Québec Jazz en juin is expanding into a year-round presenter in Québec City with an eight-concert series running from January 17 to April 25, 2027.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="cul-quebec-jazz" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Québec Jazz en juin launches “Peut contenir des traces de jazz” in January 2027"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Québec Jazz en juin launches “Peut contenir des traces de jazz” in January 2027"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Québec Jazz en juin launches “Peut contenir des traces de jazz” in January 2027"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="cul-vol-influenceurs">
+          <p class="meta">Dec. 21, 2026 · Showbizz.net (in French)</p>
+          <h3 class="titre-2"><a href="https://showbizz.net/tele/le-vol-des-influenceurs-tout-ce-que-vous-ne-vouliez-pas-necessairement-savoir" target="_blank" rel="noopener noreferrer">“Le vol des influenceurs”: documentary revisits the Sunwing influencer flight</a></h3>
+          <div class="corps"><p>A new Québec documentary takes an irreverent look back at the chartered Sunwing flight to Mexico that turned a spotlight on Québec’s influencer scene.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="cul-vol-influenceurs" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="“Le vol des influenceurs”: documentary revisits the Sunwing influencer flight"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: “Le vol des influenceurs”: documentary revisits the Sunwing influencer flight"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: “Le vol des influenceurs”: documentary revisits the Sunwing influencer flight"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="cul-imperial-bell">
+          <p class="meta">Dec. 26, 2026 · Impérial Bell</p>
+          <h3 class="titre-2"><a href="https://www.imperialbell.com/en/Lineup/List-of-shows" target="_blank" rel="noopener noreferrer">Québec City concerts in January 2027: Impérial Bell resumes January 4</a></h3>
+          <div class="corps"><p>Impérial Bell on Rue Saint-Joseph opens its January 2027 lineup on January 4, with busy dates on January 25, 28, 29 and 30. On Québec Twitch, Christmas week stayed quiet for major event announcements ahead of January’s return.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="cul-imperial-bell" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Québec City concerts in January 2027: Impérial Bell resumes January 4"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Québec City concerts in January 2027: Impérial Bell resumes January 4"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Québec City concerts in January 2027: Impérial Bell resumes January 4"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="youtube-scene">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Part Three</p>
+              <h2 class="titre-rubrique">Québec’s YouTube Scene</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+          <p class="partie-intro">Online year-end revues, Québec creators to watch in 2027 and local holiday video releases.</p><div class="secondaires grille-3">
+        <article class="col-filet" id="yt-mille-bye-bye">
+          <p class="meta">Dec. 23, 2026 · Le Devoir (in French)</p>
+          <h3 class="titre-2"><a href="https://www.ledevoir.com/culture/ecrans/1034438/quebec-mille-bye-bye" target="_blank" rel="noopener noreferrer">A Québec of a thousand “Bye byes”: online year-end revues multiply</a></h3>
+          <div class="corps"><p>Le Devoir examines the rise of independent YouTube and web year-end comedy revues — such as SCRAM 2026 by Les Piles-Poils — reshaping a holiday ritual once dominated by television’s single Bye bye.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="yt-mille-bye-bye" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="A Québec of a thousand “Bye byes”: online year-end revues multiply"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: A Québec of a thousand “Bye byes”: online year-end revues multiply"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: A Québec of a thousand “Bye byes”: online year-end revues multiply"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="yt-aly-shahin">
+          <p class="meta">Dec. 23, 2026 · billie (in French)</p>
+          <h3 class="titre-2"><a href="https://www.billie.ca/Aly-Brassard-Shahin-parmis-les-canadiens-a-surveiller-en-2027-Youtube" target="_blank" rel="noopener noreferrer">Aly Brassard and Shahin named among 10 Canadian content creators to watch in 2027</a></h3>
+          <div class="corps"><p>Two well-known Québec creators, Aly Brassard and Shahin, earned spots on the list of ten Canadian YouTube creators to watch in 2027.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="yt-aly-shahin" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Aly Brassard and Shahin named among 10 Canadian content creators to watch in 2027"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Aly Brassard and Shahin named among 10 Canadian content creators to watch in 2027"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Aly Brassard and Shahin named among 10 Canadian content creators to watch in 2027"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="yt-forbidden-order">
+          <p class="meta">Dec. 22, 2026 · MetalUniverse.net (in French)</p>
+          <h3 class="titre-2"><a href="https://metaluniverse.net/forbidden-order-le-groupe-quebecois-devoile-une-chanson-de-noel-originale-gone-for-christmas-et-son-videoclip-danimation/" target="_blank" rel="noopener noreferrer">Forbidden Order unveils original holiday track “Gone For Christmas” with animated video</a></h3>
+          <div class="corps"><p>Québec band Forbidden Order released its original holiday song “Gone For Christmas” on YouTube alongside a new animated music video.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="yt-forbidden-order" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Forbidden Order unveils original holiday track “Gone For Christmas” with animated video"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Forbidden Order unveils original holiday track “Gone For Christmas” with animated video"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Forbidden Order unveils original holiday track “Gone For Christmas” with animated video"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="petits-youtubeurs">
+        <details>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Part Four</p>
+              <h2 class="titre-rubrique">Small Québec YouTubers to Discover</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+          <p class="partie-intro">18 recent videos from 18 new small Québec channels (under 50,000 subscribers, checked directly on YouTube on December 27, 2026; zero repeats from Vol. 3). Every video and channel link was opened and verified.</p><div class="secondaires grille-3">
+        <article class="col-filet" id="pyt-01-blfrgg">
+          <p class="meta">Dec. 27, 2026 · Caroline Morel (816 subscribers, checked Dec. 27, 2026) · Wildlife Photography</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=BLFrggbNxAE" target="_blank" rel="noopener noreferrer">Les difficultés de la photographie animalière l&#x27;hiver au Québec</a></h3>
+          <div class="corps"><p>The practical challenges of winter wildlife photography in Québec, explained in the field.</p><p>Channel: <a href="https://www.youtube.com/@CarolineMorelphotograph" target="_blank" rel="noopener noreferrer">Caroline Morel (@CarolineMorelphotograph)</a> · Length: 18:40.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-01-blfrgg" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Les difficultés de la photographie animalière l&#x27;hiver au Québec"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Les difficultés de la photographie animalière l&#x27;hiver au Québec"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Les difficultés de la photographie animalière l&#x27;hiver au Québec"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-02-7auhok">
+          <p class="meta">Dec. 27, 2026 · Steff Aubin (253 subscribers, checked Dec. 27, 2026) · Québec Music</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=7AuhOK9SdMM" target="_blank" rel="noopener noreferrer">Mon Joe – Paul Piché (Acoustic Cover + Accords)</a></h3>
+          <div class="corps"><p>Acoustic guitar cover with chords of Paul Piché’s Québec classic “Mon Joe”.</p><p>Channel: <a href="https://www.youtube.com/@aubinsteff2051" target="_blank" rel="noopener noreferrer">Steff Aubin (@aubinsteff2051)</a> · Length: 5:22.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-02-7auhok" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Mon Joe – Paul Piché (Acoustic Cover + Accords)"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Mon Joe – Paul Piché (Acoustic Cover + Accords)"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Mon Joe – Paul Piché (Acoustic Cover + Accords)"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-03-zjdncn">
+          <p class="meta">Dec. 23, 2026 · Step by Step Tours (339 subscribers, checked Dec. 27, 2026) · Heritage · Québec City</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=ZJdNcnyrJrw" target="_blank" rel="noopener noreferrer">[4K] Balade de Noël dans le Vieux-Québec | Décembre 2026 | Ville de Québec, Canada 🇨🇦</a></h3>
+          <div class="corps"><p>A 4K winter walk through the illuminated streets of Old Québec in December 2026.</p><p>Channel: <a href="https://www.youtube.com/@StepbyStepTours-h4i" target="_blank" rel="noopener noreferrer">Step by Step Tours (@StepbyStepTours-h4i)</a> · Length: 49:06.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-03-zjdncn" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="[4K] Balade de Noël dans le Vieux-Québec | Décembre 2026 | Ville de Québec, Canada 🇨🇦"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: [4K] Balade de Noël dans le Vieux-Québec | Décembre 2026 | Ville de Québec, Canada 🇨🇦"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: [4K] Balade de Noël dans le Vieux-Québec | Décembre 2026 | Ville de Québec, Canada 🇨🇦"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-04-ouelcn">
+          <p class="meta">Dec. 21, 2026 · TheWalkingFrank (325 subscribers, checked Dec. 27, 2026) · Québec City · Holidays</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=oUElCnNPwdg" target="_blank" rel="noopener noreferrer">[4K60FPS] Québec city | Walking around Québec city Christmas Markets | Dji Action 5 pro</a></h3>
+          <div class="corps"><p>A 4K walk through Québec City’s Christmas market and historic core.</p><p>Channel: <a href="https://www.youtube.com/@TheWalkingFrank" target="_blank" rel="noopener noreferrer">TheWalkingFrank (@TheWalkingFrank)</a> · Length: 49:24.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-04-ouelcn" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="[4K60FPS] Québec city | Walking around Québec city Christmas Markets | Dji Action 5 pro"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: [4K60FPS] Québec city | Walking around Québec city Christmas Markets | Dji Action 5 pro"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: [4K60FPS] Québec city | Walking around Québec city Christmas Markets | Dji Action 5 pro"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-05-g8i1-l">
+          <p class="meta">Dec. 20, 2026 · Courir pour le plaisir avec Renaud (Courir pour le plaisir) (65 subscribers, checked Dec. 27, 2026) · Outdoors · Mauricie</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=g8i1-legm-E" target="_blank" rel="noopener noreferrer">Parc national de la Mauricie: ma course en sentier du 20 décembre 2026</a></h3>
+          <div class="corps"><p>Winter trail run in La Mauricie National Park, filmed on December 20, 2026.</p><p>Channel: <a href="https://www.youtube.com/@courirpourleplaisiravecren5626" target="_blank" rel="noopener noreferrer">Courir pour le plaisir avec Renaud (Courir pour le plaisir) (@courirpourleplaisiravecren5626)</a> · Length: 3:01.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-05-g8i1-l" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Parc national de la Mauricie: ma course en sentier du 20 décembre 2026"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Parc national de la Mauricie: ma course en sentier du 20 décembre 2026"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Parc national de la Mauricie: ma course en sentier du 20 décembre 2026"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-06-qdysc9">
+          <p class="meta">Dec. 19, 2026 · Mon Québec d&#x27;Antan (187 subscribers, checked Dec. 27, 2026) · History · Heritage</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=qdYSC90fFSs" target="_blank" rel="noopener noreferrer">La maison de grand-maman au Québec dans les années 60 : 30 objets que plus personne ne connaît</a></h3>
+          <div class="corps"><p>A look back at thirty everyday objects found in Québec homes during the 1960s.</p><p>Channel: <a href="https://www.youtube.com/@MonQu%C3%A9becdAntan" target="_blank" rel="noopener noreferrer">Mon Québec d&#x27;Antan (@MonQu%C3%A9becdAntan)</a> · Length: 33:37.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-06-qdysc9" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="La maison de grand-maman au Québec dans les années 60 : 30 objets que plus personne ne connaît"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: La maison de grand-maman au Québec dans les années 60 : 30 objets que plus personne ne connaît"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: La maison de grand-maman au Québec dans les années 60 : 30 objets que plus personne ne connaît"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-07-lu4ho0">
+          <p class="meta">Dec. 16, 2026 · Société historique de Montréal (495 subscribers, checked Dec. 27, 2026) · History · Trad Culture</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=Lu4Ho0YnlhA" target="_blank" rel="noopener noreferrer">(En)quête d’une tradition. Du folklore au néo-trad</a></h3>
+          <div class="corps"><p>A talk by the Société historique de Montréal tracing Québec’s shift from folklore to neo-trad.</p><p>Channel: <a href="https://www.youtube.com/@shmtl" target="_blank" rel="noopener noreferrer">Société historique de Montréal (@shmtl)</a> · Length: 56:36.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-07-lu4ho0" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="(En)quête d’une tradition. Du folklore au néo-trad"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: (En)quête d’une tradition. Du folklore au néo-trad"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: (En)quête d’une tradition. Du folklore au néo-trad"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-08-gnnuwk">
+          <p class="meta">Dec. 16, 2026 · Damien C (309 subscribers, checked Dec. 27, 2026) · Québec Music</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=GnnUwK8Qz9I" target="_blank" rel="noopener noreferrer">Un p&#x27;tit tour (Les Cowboys Fringants cover)</a></h3>
+          <div class="corps"><p>An acoustic cover of Les Cowboys Fringants’ “Un p’tit tour”.</p><p>Channel: <a href="https://www.youtube.com/@tidam" target="_blank" rel="noopener noreferrer">Damien C (@tidam)</a> · Length: 3:00.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-08-gnnuwk" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Un p&#x27;tit tour (Les Cowboys Fringants cover)"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Un p&#x27;tit tour (Les Cowboys Fringants cover)"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Un p&#x27;tit tour (Les Cowboys Fringants cover)"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-09-r0v-pw">
+          <p class="meta">Dec. 14, 2026 · Jeu.de.forets (162 subscribers, checked Dec. 27, 2026) · Woodworking · Craft</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=R0v-pw1wvEI" target="_blank" rel="noopener noreferrer">Table basse | Chêne rouge et marbre | Jeu de forêts version longue</a></h3>
+          <div class="corps"><p>Full workshop build of a red oak and marble coffee table.</p><p>Channel: <a href="https://www.youtube.com/@Jeu.de.forets" target="_blank" rel="noopener noreferrer">Jeu.de.forets (@Jeu.de.forets)</a> · Length: 11:38.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-09-r0v-pw" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Table basse | Chêne rouge et marbre | Jeu de forêts version longue"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Table basse | Chêne rouge et marbre | Jeu de forêts version longue"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Table basse | Chêne rouge et marbre | Jeu de forêts version longue"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-10-eug5fs">
+          <p class="meta">Dec. 14, 2026 · Family Perdrix (112 subscribers, checked Dec. 27, 2026) · Outdoors · Hiking</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=eUG5fsZr-Do" target="_blank" rel="noopener noreferrer">2 MOIS POUR MONTER LA MONTAGNE LA PLUS ARDUE AU QUÉBEC! (ÇA TOURNE MAL)</a></h3>
+          <div class="corps"><p>Two months of preparation to climb one of Québec’s toughest mountain trails.</p><p>Channel: <a href="https://www.youtube.com/@FamilyPerdrix" target="_blank" rel="noopener noreferrer">Family Perdrix (@FamilyPerdrix)</a> · Length: 7:28.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-10-eug5fs" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="2 MOIS POUR MONTER LA MONTAGNE LA PLUS ARDUE AU QUÉBEC! (ÇA TOURNE MAL)"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: 2 MOIS POUR MONTER LA MONTAGNE LA PLUS ARDUE AU QUÉBEC! (ÇA TOURNE MAL)"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: 2 MOIS POUR MONTER LA MONTAGNE LA PLUS ARDUE AU QUÉBEC! (ÇA TOURNE MAL)"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-11-x-vrgf">
+          <p class="meta">Dec. 13, 2026 · Recette Québécoise Avec Manon (112 subscribers, checked Dec. 27, 2026) · Québec Cooking</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=X-vrgF0Vcug" target="_blank" rel="noopener noreferrer">Le cipâte du réveillon, la recette complète !</a></h3>
+          <div class="corps"><p>Step-by-step recipe for traditional Québec holiday cipâte.</p><p>Channel: <a href="https://www.youtube.com/@RecetteQuebecoiseAvecManon" target="_blank" rel="noopener noreferrer">Recette Québécoise Avec Manon (@RecetteQuebecoiseAvecManon)</a> · Length: 3:01.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-11-x-vrgf" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Le cipâte du réveillon, la recette complète !"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Le cipâte du réveillon, la recette complète !"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Le cipâte du réveillon, la recette complète !"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-12-jgq0s3">
+          <p class="meta">Dec. 13, 2026 · GDICommander (290 subscribers, checked Dec. 27, 2026) · Québec Video Games</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=JGq0S3KazIk" target="_blank" rel="noopener noreferrer">GDI NEWS + un bon jeu québécois! (#1014)</a></h3>
+          <div class="corps"><p>Gaming news and live showcase of a Québec-made video game.</p><p>Channel: <a href="https://www.youtube.com/@GDICommander" target="_blank" rel="noopener noreferrer">GDICommander (@GDICommander)</a> · Length: 2:23:44.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-12-jgq0s3" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="GDI NEWS + un bon jeu québécois! (#1014)"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: GDI NEWS + un bon jeu québécois! (#1014)"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: GDI NEWS + un bon jeu québécois! (#1014)"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-13-ykqyxp">
+          <p class="meta">Dec. 13, 2026 · Yves Win Photo Extra (613 subscribers, checked Dec. 27, 2026) · Nature Photography</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=ykQyxpeJcOw" target="_blank" rel="noopener noreferrer">La migration des oies blanches du Canada vu d&#x27;en haut</a></h3>
+          <div class="corps"><p>Aerial footage and photography notes on the snow goose migration.</p><p>Channel: <a href="https://www.youtube.com/@Photo-graphie" target="_blank" rel="noopener noreferrer">Yves Win Photo Extra (@Photo-graphie)</a> · Length: 7:19.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-13-ykqyxp" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="La migration des oies blanches du Canada vu d&#x27;en haut"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: La migration des oies blanches du Canada vu d&#x27;en haut"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: La migration des oies blanches du Canada vu d&#x27;en haut"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-14-o7p7wj">
+          <p class="meta">Dec. 11, 2026 · Mike Lapointe - Aventure - Nature - Plein air (868 subscribers, checked Dec. 27, 2026) · Outdoors · Adventure</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=o7p7wJ8x3eA" target="_blank" rel="noopener noreferrer">Mont Sugar Loaf WOW!</a></h3>
+          <div class="corps"><p>Nature hike and winter views around Mount Sugar Loaf.</p><p>Channel: <a href="https://www.youtube.com/@mike-aventure-nature-plein-air" target="_blank" rel="noopener noreferrer">Mike Lapointe - Aventure - Nature - Plein air (@mike-aventure-nature-plein-air)</a> · Length: 24:02.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-14-o7p7wj" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Mont Sugar Loaf WOW!"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Mont Sugar Loaf WOW!"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Mont Sugar Loaf WOW!"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-15-f2haar">
+          <p class="meta">Dec. 11, 2026 · Viva la Vida avec Valérie  (85 subscribers, checked Dec. 27, 2026) · Food · Québec City</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=f2HaAR2SL_I" target="_blank" rel="noopener noreferrer">Vlog gourmand Vieux-Québec ✨ Chez Wong, Hobbit, bars, marché &amp; haul #vlog </a></h3>
+          <div class="corps"><p>A food tour of Old Québec and its independent spots during the holiday season.</p><p>Channel: <a href="https://www.youtube.com/@VivalaVida-Val" target="_blank" rel="noopener noreferrer">Viva la Vida avec Valérie  (@VivalaVida-Val)</a> · Length: 17:39.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-15-f2haar" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Vlog gourmand Vieux-Québec ✨ Chez Wong, Hobbit, bars, marché &amp; haul #vlog"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Vlog gourmand Vieux-Québec ✨ Chez Wong, Hobbit, bars, marché &amp; haul #vlog"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Vlog gourmand Vieux-Québec ✨ Chez Wong, Hobbit, bars, marché &amp; haul #vlog"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-16-mt1tly">
+          <p class="meta">Dec. 10, 2026 · Nicolas Beaulieu (176 subscribers, checked Dec. 27, 2026) · Winter Cycling · Québec</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=MT1TlYvaU5U" target="_blank" rel="noopener noreferrer">Vélotaf après la première neige ; je suis en pneus slick 💥</a></h3>
+          <div class="corps"><p>Commuting by bicycle in Québec right after the first snowfall.</p><p>Channel: <a href="https://www.youtube.com/@NicolasBeaulieuQc" target="_blank" rel="noopener noreferrer">Nicolas Beaulieu (@NicolasBeaulieuQc)</a> · Length: 44:50.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-16-mt1tly" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Vélotaf après la première neige ; je suis en pneus slick 💥"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Vélotaf après la première neige ; je suis en pneus slick 💥"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Vélotaf après la première neige ; je suis en pneus slick 💥"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-17-7g6ppc">
+          <p class="meta">Dec. 5, 2026 · Québec Gourmand (373 subscribers, checked Dec. 27, 2026) · Cooking · Traditions</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=7g6PPcDEu8c" target="_blank" rel="noopener noreferrer">7 plats du temps des fêtes que faisait grand-mère au Québec (et où on les mange encore)</a></h3>
+          <div class="corps"><p>Overview of seven traditional Québec holiday dishes.</p><p>Channel: <a href="https://www.youtube.com/@Qu%C3%A9becGourmand" target="_blank" rel="noopener noreferrer">Québec Gourmand (@Qu%C3%A9becGourmand)</a> · Length: 20:43.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-17-7g6ppc" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="7 plats du temps des fêtes que faisait grand-mère au Québec (et où on les mange encore)"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: 7 plats du temps des fêtes que faisait grand-mère au Québec (et où on les mange encore)"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: 7 plats du temps des fêtes que faisait grand-mère au Québec (et où on les mange encore)"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="pyt-18-hlvpos">
+          <p class="meta">Nov. 28, 2026 · TerraNonima  (307 subscribers, checked Dec. 27, 2026) · Toponymy · History</p>
+          <h3 class="titre-2"><a href="https://www.youtube.com/watch?v=hLvposbaoGA" target="_blank" rel="noopener noreferrer">Lévis : pourquoi ce nom ? | Trois noms pour une seule falaise</a></h3>
+          <div class="corps"><p>Where does the name Lévis come from? The story of three names for one cliff facing Québec City.</p><p>Channel: <a href="https://www.youtube.com/@TerraNonima" target="_blank" rel="noopener noreferrer">TerraNonima  (@TerraNonima)</a> · Length: 5:33.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="pyt-18-hlvpos" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Lévis : pourquoi ce nom ? | Trois noms pour une seule falaise"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Lévis : pourquoi ce nom ? | Trois noms pour une seule falaise"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Lévis : pourquoi ce nom ? | Trois noms pour une seule falaise"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="science-ia">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Part Five</p>
+              <h2 class="titre-rubrique">Science &amp; AI</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+          <p class="partie-intro">AI governance in Québec, Québec City-built tools, AI agent safety and public health.</p><div class="secondaires grille-3">
+        <article class="col-filet" id="sci-conseil-innovation">
+          <p class="meta">Dec. 20, 2026 · Mon Carnet (in French)</p>
+          <h3 class="titre-2"><a href="https://moncarnet.com/2026/12/20/quebec-coupe-les-vivres-au-conseil-de-linnovation-et-confie-lintelligence-artificielle-a-alain-therrien/" target="_blank" rel="noopener noreferrer">Québec cuts funding to Conseil de l’innovation and hands AI portfolio to Alain Therrien</a></h3>
+          <div class="corps"><p>Following the suspension of junior minister Anne Nguyen, the Québec government transferred AI and digital responsibilities to Treasury Board President Alain Therrien while ending funding for the Conseil de l’innovation du Québec.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="sci-conseil-innovation" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Québec cuts funding to Conseil de l’innovation and hands AI portfolio to Alain Therrien"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Québec cuts funding to Conseil de l’innovation and hands AI portfolio to Alain Therrien"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Québec cuts funding to Conseil de l’innovation and hands AI portfolio to Alain Therrien"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="sci-logisentinelle">
+          <p class="meta">Dec. 23, 2026 · Le Carrefour de Québec (in French)</p>
+          <h3 class="titre-2"><a href="https://www.carrefourdequebec.com/2026/12/une-solution-dia-faite-a-quebec-pour-sattaquer-aux-airbnb-illegaux/" target="_blank" rel="noopener noreferrer">LogiSentinelle: a Québec City AI tool built to flag illegal short-term rentals</a></h3>
+          <div class="corps"><p>Québec City developer Sahil Khoja created LogiSentinelle, an AI tool aimed at helping municipalities detect illegal short-term tourist rentals more effectively.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="sci-logisentinelle" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="LogiSentinelle: a Québec City AI tool built to flag illegal short-term rentals"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: LogiSentinelle: a Québec City AI tool built to flag illegal short-term rentals"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: LogiSentinelle: a Québec City AI tool built to flag illegal short-term rentals"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="sci-neuralese">
+          <p class="meta">Dec. 26, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2309571/intelligence-artificielle-neuralese-langage-securite" target="_blank" rel="noopener noreferrer">“Neuralese,” the AI shorthand worrying experts</a></h3>
+          <div class="corps"><p>Radio-Canada reports on Microsoft President Brad Smith’s warnings about “neuralese” — internal exchanges between AI agents that humans cannot easily read, raising oversight concerns.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="sci-neuralese" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="“Neuralese,” the AI shorthand worrying experts"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: “Neuralese,” the AI shorthand worrying experts"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: “Neuralese,” the AI shorthand worrying experts"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="sci-sante-quebec">
+          <p class="meta">Dec. 21, 2026 · Government of Québec (in French)</p>
+          <h3 class="titre-2"><a href="https://www.quebec.ca/nouvelles/actualites/details/urgences-sous-pression-et-circulation-des-virus-sante-quebec-et-la-sante-publique-font-le-point-73634" target="_blank" rel="noopener noreferrer">ER pressure and winter viruses: Santé Québec and Public Health issue update</a></h3>
+          <div class="corps"><p>Ahead of holiday gatherings, Santé Québec and the province’s public health directorate released an update on circulating respiratory viruses and emergency-room capacity.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="sci-sante-quebec" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="ER pressure and winter viruses: Santé Québec and Public Health issue update"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: ER pressure and winter viruses: Santé Québec and Public Health issue update"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: ER pressure and winter viruses: Santé Québec and Public Health issue update"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="espace">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Part Six</p>
+              <h2 class="titre-rubrique">Space Exploration</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+          <p class="partie-intro">Joshua Kutryk’s spacewalk and Canadian time-in-space record, Starship’s double recovery and the Lunar Gateway.</p><div class="secondaires grille-3">
+        <article class="col-filet" id="esp-kutryk-record">
+          <p class="meta">Dec. 25, 2026 · Le Nouvelliste / CP (in French)</p>
+          <h3 class="titre-2"><a href="https://www.lenouvelliste.ca/actualites/2026/12/25/joshua-kutryk-devient-le-canadien-ayant-passe-le-plus-de-temps-dans-l-espace-JLZ5SZMWORFZVMAAM2VCTR2PCA/" target="_blank" rel="noopener noreferrer">Joshua Kutryk becomes the Canadian with the most cumulative time in space</a></h3>
+          <div class="corps"><p>On Christmas Day, Canadian Space Agency astronaut Joshua Kutryk, aboard the International Space Station, surpassed the Canadian record for total time spent in space.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="esp-kutryk-record" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Joshua Kutryk becomes the Canadian with the most cumulative time in space"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Joshua Kutryk becomes the Canadian with the most cumulative time in space"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Joshua Kutryk becomes the Canadian with the most cumulative time in space"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="esp-kutryk-sortie">
+          <p class="meta">Dec. 23, 2026 · Canadian Space Agency (in French)</p>
+          <h3 class="titre-2"><a href="https://www.asc-csa.gc.ca/fra/actualites/nouvelles/2026/2026-12-23-joshua-kutryk-effectuera-troisieme-sortie-dans-espace-exterieur-station-spatiale-internationale.asp" target="_blank" rel="noopener noreferrer">Third spacewalk for Joshua Kutryk outside the International Space Station</a></h3>
+          <div class="corps"><p>The Canadian Space Agency and NASA confirmed Joshua Kutryk’s third spacewalk alongside NASA astronaut Anil Menon to carry out exterior work on the ISS.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="esp-kutryk-sortie" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Third spacewalk for Joshua Kutryk outside the International Space Station"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Third spacewalk for Joshua Kutryk outside the International Space Station"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Third spacewalk for Joshua Kutryk outside the International Space Station"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="esp-starship-16">
+          <p class="meta">Dec. 22, 2026 · Euronews (in French)</p>
+          <h3 class="titre-2"><a href="https://fr.euronews.com/2026/12/22/spacex-recupere-pour-la-premiere-fois-lintegralite-de-la-fusee-starship" target="_blank" rel="noopener noreferrer">SpaceX achieves historic first with full double recovery of Starship and booster</a></h3>
+          <div class="corps"><p>During its test flight launched from Starbase, Texas, on December 21, SpaceX recovered both stages of its Starship mega-rocket for the first time.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="esp-starship-16" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="SpaceX achieves historic first with full double recovery of Starship and booster"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: SpaceX achieves historic first with full double recovery of Starship and booster"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: SpaceX achieves historic first with full double recovery of Starship and booster"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="esp-esa-gateway">
+          <p class="meta">Dec. 26, 2026 · NeoTeo (in French)</p>
+          <h3 class="titre-2"><a href="https://www.neoteo.com/fr/gateway-lesa-dit-avoir-clos-le-contrat-de-ravitaillement" target="_blank" rel="noopener noreferrer">Lunar Gateway: ESA says it has largely closed its resupply contract</a></h3>
+          <div class="corps"><p>Daniel Neuenschwander stated that the European Space Agency has largely closed its Gateway resupply contract, while a December resolution reallocates 260 million euros across three priorities.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="esp-esa-gateway" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Lunar Gateway: ESA says it has largely closed its resupply contract"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Lunar Gateway: ESA says it has largely closed its resupply contract"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Lunar Gateway: ESA says it has largely closed its resupply contract"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+
+      <div class="ouverture-une" id="une">
+        <p class="kicker kicker--section">Part Seven · Québec Independence · Front Page</p>
+        <h1 class="manchette">“Maîtres chez nous” on licence plates: Paul St-Pierre Plamondon’s wish sparks pushback from the Innu Nation as Québec prepares an official visit to Paris</h1>
+        <p class="chapo">Between December 20 and 26, 2026, Premier Paul St-Pierre Plamondon reignited debate over Québec’s symbols by saying he hopes “Maîtres chez nous” will one day replace “Je me souviens” on licence plates — a proposal swiftly denounced as archaic by Québec’s nine Innu communities. Meanwhile, Québec confirmed a first official meeting with Emmanuel Macron in mid-January, rolled out a 7-cent gas tax cut and ratified a deal with CSN paramedics, as a new report warned of rapid anglicization in Gatineau.</p>
+      </div>
+
+      <section class="bloc-une" aria-label="Week in review">
+        <div class="ouverture" id="bilan">
+          <p class="byline">Week in Review · December 26, 2026</p>
+          <div class="bilan-2">
+            <div class="bilan-col">
+              <h3>What moved forward</h3>
+              <ul>
+                <li><strong>Québec–France diplomacy (Dec. 22)</strong>: Paul St-Pierre Plamondon’s first official visit to Paris announced, with a meeting with Emmanuel Macron expected around January 14.</li>
+                <li><strong>Health labour peace (Dec. 22)</strong>: 3,500 CSN paramedics ratify an agreement in principle with Québec after more than three years without a contract.</li>
+                <li><strong>Pocketbook &amp; workers (Dec. 21 &amp; 23)</strong>: Québec’s 7-cent/litre gas tax cut takes effect; Ottawa extends temporary work permits for Québec workers through late 2027.</li>
+              </ul>
+            </div>
+            <div class="bilan-col">
+              <h3>What moved back</h3>
+              <ul>
+                <li><strong>First Nations relations (Dec. 22–23)</strong>: PSPP’s wish to put “Maîtres chez nous” on licence plates draws firm opposition from the Innu Nation.</li>
+                <li><strong>French decline in the Outaouais (Dec. 20)</strong>: a report identifies Gatineau as the fastest-anglicizing area in Québec.</li>
+                <li><strong>AI governance (Dec. 20)</strong>: funding ends for the Conseil de l’innovation du Québec alongside a cabinet reshuffle following Anne Nguyen’s suspension.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="rubrique" id="assemblee">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Independence · Québec</p>
+              <h2 class="titre-rubrique">National Assembly &amp; Government</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+<div class="secondaires grille-3">
+        <article class="col-filet" id="ind-pspp-plaques">
+          <p class="meta">Dec. 22, 2026 · Radio-Canada / CP (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres" target="_blank" rel="noopener noreferrer">“Maîtres chez nous”: Paul St-Pierre Plamondon wants to replace “Je me souviens” on licence plates</a></h3>
+          <div class="corps"><p>In a TV5 Monde interview, Premier Paul St-Pierre Plamondon said he would one day like to see “Maîtres chez nous” replace “Je me souviens” on Québec licence plates. The SAAQ has received no formal request so far.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ind-pspp-plaques" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="“Maîtres chez nous”: Paul St-Pierre Plamondon wants to replace “Je me souviens” on licence plates"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: “Maîtres chez nous”: Paul St-Pierre Plamondon wants to replace “Je me souviens” on licence plates"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: “Maîtres chez nous”: Paul St-Pierre Plamondon wants to replace “Je me souviens” on licence plates"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="ind-taxe-essence">
+          <p class="meta">Dec. 21, 2026 · La Presse (in French)</p>
+          <h3 class="titre-2"><a href="https://www.lapresse.ca/affaires/economie/2026-12-21/taxe-sur-l-essence/la-baisse-de-7-cents-le-litre-est-en-vigueur.php" target="_blank" rel="noopener noreferrer">Gas tax: Québec’s 7-cent-per-litre cut takes effect</a></h3>
+          <div class="corps"><p>Québec’s 7-cent-per-litre provincial gas tax reduction came into force on Monday, December 21, just ahead of holiday travel.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ind-taxe-essence" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Gas tax: Québec’s 7-cent-per-litre cut takes effect"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Gas tax: Québec’s 7-cent-per-litre cut takes effect"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Gas tax: Québec’s 7-cent-per-litre cut takes effect"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="ind-paramedics-csn">
+          <p class="meta">Dec. 22, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte" target="_blank" rel="noopener noreferrer">CSN paramedics adopt agreement in principle with Québec</a></h3>
+          <div class="corps"><p>More than three years after their contract expired, 3,500 CSN-affiliated paramedics ratified an agreement in principle with Québec running through 2030, including a 17.4% wage increase over five years.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ind-paramedics-csn" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="CSN paramedics adopt agreement in principle with Québec"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: CSN paramedics adopt agreement in principle with Québec"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: CSN paramedics adopt agreement in principle with Québec"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="ind-qualite-air">
+          <p class="meta">Dec. 21, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2307860/projet-loi-qualite-air-parti-quebecois" target="_blank" rel="noopener noreferrer">PQ government urged to table a new air-quality bill</a></h3>
+          <div class="corps"><p>Environmental advocates are calling on the St-Pierre Plamondon government to table a new air-quality bill; Québec says the file remains a priority.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ind-qualite-air" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="PQ government urged to table a new air-quality bill"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: PQ government urged to table a new air-quality bill"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: PQ government urged to table a new air-quality bill"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="ind-imane-benchouk">
+          <p class="meta">Dec. 22, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2308860/imane-famille-enseignante-immigration-quebec" target="_blank" rel="noopener noreferrer">Immigration: rejection of teacher Imane Benchouk’s file sparks criticism</a></h3>
+          <div class="corps"><p>Teacher Imane Benchouk faces leaving Québec after checking the wrong box on a form; Québec cites misrepresentation while opposition parties criticize a lack of compassion.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ind-imane-benchouk" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Immigration: rejection of teacher Imane Benchouk’s file sparks criticism"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Immigration: rejection of teacher Imane Benchouk’s file sparks criticism"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Immigration: rejection of teacher Imane Benchouk’s file sparks criticism"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="tribunaux">
+        <details>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Independence · Courts</p>
+              <h2 class="titre-rubrique">Courts</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+<div class="corps"><p>No major new court ruling affecting Québec’s constitutional powers was issued during the December 20–26 judicial holiday recess. Follow-ups to the Supreme Court’s late-November Bill 21 ruling and the appeal over the oath to the King remain on the 2027 docket.</p></div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="ottawa">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Independence · Federal</p>
+              <h2 class="titre-rubrique">Ottawa &amp; Canada</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+<div class="secondaires grille-3">
+        <article class="col-filet" id="ind-ircc-quebec">
+          <p class="meta">Dec. 23, 2026 · Canada.ca / IRCC</p>
+          <h3 class="titre-2"><a href="https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/avis/canada-prolonge-mesure-temporaire-soutenir-travailleurs-employeurs-quebec.html" target="_blank" rel="noopener noreferrer">Ottawa extends temporary work-permit measure for Québec workers through Dec. 31, 2027</a></h3>
+          <div class="corps"><p>Immigration, Refugees and Citizenship Canada extended until December 31, 2027 its temporary public policy facilitating work permits for prospective permanent residence candidates in Québec and their spouses.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ind-ircc-quebec" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Ottawa extends temporary work-permit measure for Québec workers through Dec. 31, 2027"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Ottawa extends temporary work-permit measure for Québec workers through Dec. 31, 2027"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Ottawa extends temporary work-permit measure for Québec workers through Dec. 31, 2027"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="sondages">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Independence · Public Opinion</p>
+              <h2 class="titre-rubrique">Public Opinion &amp; Language</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+<div class="secondaires grille-3">
+        <article class="col-filet" id="ind-gatineau-langue">
+          <p class="meta">Dec. 20, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2308696/gatineau-anglicisation-rapport" target="_blank" rel="noopener noreferrer">Gatineau is the fastest-anglicizing area in Québec, report finds</a></h3>
+          <div class="corps"><p>A report covered by Radio-Canada shows that the English-speaking population in the Gatineau metropolitan area grew nearly three times faster than the French-speaking population over twenty years.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ind-gatineau-langue" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Gatineau is the fastest-anglicizing area in Québec, report finds"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Gatineau is the fastest-anglicizing area in Québec, report finds"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Gatineau is the fastest-anglicizing area in Québec, report finds"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="mouvement">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Independence · Civil Society</p>
+              <h2 class="titre-rubrique">The Movement &amp; Nation-to-Nation Relations</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+<div class="secondaires grille-3">
+        <article class="col-filet" id="ind-nation-innue">
+          <p class="meta">Dec. 23, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon" target="_blank" rel="noopener noreferrer">Innu Nation reminds PSPP he is “not master in our house”</a></h3>
+          <div class="corps"><p>Representatives of Québec’s nine Innu communities called the proposed “Maîtres chez nous” motto archaic, stressing Indigenous peoples’ UN-recognized right to self-determination and the lasting harms of colonialism.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ind-nation-innue" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Innu Nation reminds PSPP he is “not master in our house”"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Innu Nation reminds PSPP he is “not master in our house”"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Innu Nation reminds PSPP he is “not master in our house”"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="international">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Independence · Abroad</p>
+              <h2 class="titre-rubrique">International</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+<div class="secondaires grille-3">
+        <article class="col-filet" id="ind-pspp-macron">
+          <p class="meta">Dec. 22, 2026 · Le Devoir / CP (in French)</p>
+          <h3 class="titre-2"><a href="https://www.ledevoir.com/politique/quebec/1034459/paul-st-pierre-plamondon-rendra-france-rencontrer-emmanuel-macron" target="_blank" rel="noopener noreferrer">Paul St-Pierre Plamondon to visit France and meet Emmanuel Macron</a></h3>
+          <div class="corps"><p>Québec’s Premier will make his first official visit to France in mid-January 2027, with a meeting with French President Emmanuel Macron expected around January 14.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ind-pspp-macron" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Paul St-Pierre Plamondon to visit France and meet Emmanuel Macron"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Paul St-Pierre Plamondon to visit France and meet Emmanuel Macron"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Paul St-Pierre Plamondon to visit France and meet Emmanuel Macron"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="bons-coups">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Independence · Living Together</p>
+              <h2 class="titre-rubrique">Community Good Deeds</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+<div class="secondaires grille-3">
+        <article class="col-filet" id="bc-bouchee-genereuse">
+          <p class="meta">Dec. 23, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/info/2309222/aide-alimentaire-bouche-genereuse-record" target="_blank" rel="noopener noreferrer">Solidarity in Québec City: La Bouchée généreuse rallies volunteers for 1,600 food hampers in one day</a></h3>
+          <div class="corps"><p>Facing unprecedented demand — nearly 600 people lining up and children accounting for 43% of recipients — La Bouchée généreuse volunteers mobilized to distribute at least 1,600 holiday food hampers on December 23.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="bc-bouchee-genereuse" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Solidarity in Québec City: La Bouchée généreuse rallies volunteers for 1,600 food hampers in one day"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Solidarity in Québec City: La Bouchée généreuse rallies volunteers for 1,600 food hampers in one day"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Solidarity in Québec City: La Bouchée généreuse rallies volunteers for 1,600 food hampers in one day"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="bc-yahndawa">
+          <p class="meta">Dec. 2026 · Canada.ca / ISC (in French)</p>
+          <h3 class="titre-2"><a href="https://www.canada.ca/fr/services-autochtones-canada/nouvelles/2026/12/les-gouvernements-du-canada-et-du-quebec-et-la-ville-de-quebec-celebrent-linauguration-du-milieu-de-vie-communautaire-yahndawa.html" target="_blank" rel="noopener noreferrer">Québec City: inauguration of Yahndawa’ community housing (94 units)</a></h3>
+          <div class="corps"><p>The Société immobilière du Regroupement des centres d’amitié autochtones du Québec (SIRCAAQ) inaugurated Yahndawa’ in Québec City, providing 94 social and affordable housing units for Indigenous students and their families.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="bc-yahndawa" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Québec City: inauguration of Yahndawa’ community housing (94 units)"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Québec City: inauguration of Yahndawa’ community housing (94 units)"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Québec City: inauguration of Yahndawa’ community housing (94 units)"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="bc-noel-autochtone">
+          <p class="meta">Dec. 24, 2026 · Radio-Canada (in French)</p>
+          <h3 class="titre-2"><a href="https://ici.radio-canada.ca/article/autochtones/2308853/noel-et-lart-de-demeurer-autochtone" target="_blank" rel="noopener noreferrer">Christmas and the art of remaining Indigenous</a></h3>
+          <div class="corps"><p>In a December 24 column, Robert Falcon Ouellette reflects on how Indigenous families blend winter holidays, traditional art and cultural transmission.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="bc-noel-autochtone" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Christmas and the art of remaining Indigenous"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Christmas and the art of remaining Indigenous"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Christmas and the art of remaining Indigenous"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="opinion">
+        <details open>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Opinion</p>
+              <h2 class="titre-rubrique">Bob’s Opinion</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+          <div class="corps opinion">
+            <p><em>Opinion, not a verified fact: this poem is kept separate from the news summaries above.</em></p>
+            <p class="poeme-titre">A Word on Steel, a Bridge Across the Sea</p>
+            <div class="poeme">
+              <p>A new line on our plates is raised this week,<br>while rain and gale beat hard on shore and creek.<br>The North speaks clear to hold its old, true ground:<br>no one is sole “lord” where more than one is found.</p>
+              <p>A trip to France, a bold step on the stage,<br>yet French slips fast out west with each new age.<br>Champlain closed his eyes on a cold, still night;<br>our laws took root in snow and winter light.</p>
+              <p>See warm food shared, new homes built side by side,<br>a heart that holds when flood and wind run wide.<br>Folk of this land, no plate can make us free:<br>it is the hand we lend, both you and me.</p>
+              <p class="vers-final">I remember with hope</p>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="retour">
+        <details>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Part Eight</p>
+              <h2 class="titre-rubrique">Looking Back · December 20 to 26</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+          <p class="partie-intro">Key moments in Québec history from December 20 to 26 (with zero repeats from Vol. −3 or earlier volumes), followed by “Before Written History”.</p><div class="secondaires grille-3">
+        <article class="col-filet" id="ret-champlain-1635">
+          <p class="meta">Dec. 25, 1635 · The Canadian Encyclopedia (in French)</p>
+          <h3 class="titre-2"><a href="https://www.thecanadianencyclopedia.ca/fr/article/champlain-et-la-fondation-de-quebec" target="_blank" rel="noopener noreferrer">Death of Samuel de Champlain in Québec City on Christmas Day</a></h3>
+          <div class="corps"><p>After suffering a stroke in the autumn of 1635, the founder of Québec City (1608) died on December 25, 1635 in the settlement he established.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ret-champlain-1635" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Death of Samuel de Champlain in Québec City on Christmas Day"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Death of Samuel de Champlain in Québec City on Christmas Day"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Death of Samuel de Champlain in Québec City on Christmas Day"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="ret-bureaux-1969">
+          <p class="meta">Dec. 23, 1969 · National Assembly of Québec (in French)</p>
+          <h3 class="titre-2"><a href="https://www.assnat.qc.ca/fr/patrimoine/chronologie/chrono75.html" target="_blank" rel="noopener noreferrer">Québec MNAs granted an allowance for riding constituency offices</a></h3>
+          <div class="corps"><p>On December 23, 1969, the Legislature Act granted Québec MNAs an allowance to maintain a local office in their electoral district to meet constituents.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ret-bureaux-1969" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Québec MNAs granted an allowance for riding constituency offices"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Québec MNAs granted an allowance for riding constituency offices"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Québec MNAs granted an allowance for riding constituency offices"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="ret-session-1976">
+          <p class="meta">Dec. 23, 1976 · National Assembly of Québec (in French)</p>
+          <h3 class="titre-2"><a href="https://www.assnat.qc.ca/fr/patrimoine/chronologie/chrono78.html" target="_blank" rel="noopener noreferrer">Prorogation of the first session of the 31st Legislature</a></h3>
+          <div class="corps"><p>On December 23, 1976, the National Assembly amended its standing orders to allow the Premier to read the inaugural address and prorogued the first session of the 31st Legislature.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ret-session-1976" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Prorogation of the first session of the 31st Legislature"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Prorogation of the first session of the 31st Legislature"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Prorogation of the first session of the 31st Legislature"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="ret-protectrice-2000">
+          <p class="meta">Dec. 20, 2000 · National Assembly of Québec (in French)</p>
+          <h3 class="titre-2"><a href="https://www.assnat.qc.ca/fr/patrimoine/chronologie/chrono90.html" target="_blank" rel="noopener noreferrer">Pauline Champoux-Lesage appointed Québec Ombudsperson</a></h3>
+          <div class="corps"><p>On December 20, 2000, the National Assembly appointed Pauline Champoux-Lesage as Québec’s Protectrice du citoyen, taking office on January 3, 2001.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ret-protectrice-2000" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Pauline Champoux-Lesage appointed Québec Ombudsperson"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Pauline Champoux-Lesage appointed Québec Ombudsperson"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Pauline Champoux-Lesage appointed Québec Ombudsperson"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="ret-avant-nuvvuagittuq">
+          <p class="meta">Before Written History · Eoarchean (~4 billion years ago) · Géologie Québec (in French)</p>
+          <h3 class="titre-2"><a href="https://gq.mines.gouv.qc.ca/lexique-stratigraphique/province-du-superieur/ceinture-de-nuvvuagittuq/" target="_blank" rel="noopener noreferrer">Before Written History: the Nuvvuagittuq Greenstone Belt in Nunavik</a></h3>
+          <div class="corps"><p>Near the Innuksuac River in Nunavik, the Nuvvuagittuq Greenstone Belt holds some of the oldest known rock formations on Earth, dating back to the Eoarchean.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ret-avant-nuvvuagittuq" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Before Written History: the Nuvvuagittuq Greenstone Belt in Nunavik"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Before Written History: the Nuvvuagittuq Greenstone Belt in Nunavik"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Before Written History: the Nuvvuagittuq Greenstone Belt in Nunavik"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+        <article class="col-filet" id="ret-avant-droulers">
+          <p class="meta">Before Written History · 15th Century · The Canadian Encyclopedia</p>
+          <h3 class="titre-2"><a href="https://www.thecanadianencyclopedia.ca/en/article/droulers-tsiionhiakwatha-archaeological-site" target="_blank" rel="noopener noreferrer">Before Written History: the Droulers-Tsiionhiakwatha Iroquoian village</a></h3>
+          <div class="corps"><p>In Saint-Anicet, Haut-Saint-Laurent, the Droulers-Tsiionhiakwatha archaeological site preserves remains of a major St. Lawrence Iroquoian village where crops were cultivated long before European arrival.</p></div>
+          <!-- art-actions:debut --><div class="art-actions" data-ancre="ret-avant-droulers" data-edition="vol-4-2026-12-26-en" data-langue="en" data-titre="Before Written History: the Droulers-Tsiionhiakwatha Iroquoian village"><button type="button" class="art-btn art-partage" aria-label="Copy link to article: Before Written History: the Droulers-Tsiionhiakwatha Iroquoian village"><svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="art-partage-txt">Copy link</span></button><button type="button" class="art-btn art-jaime" aria-pressed="false" aria-label="Like this article: Before Written History: the Droulers-Tsiionhiakwatha Iroquoian village"><svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span class="art-jaime-txt">Like</span> <span class="art-compte">0</span></button><span class="art-statut" role="status" aria-live="polite"></span></div><!-- art-actions:fin -->
+        </article>
+      </div>
+        </details>
+      </section>
+
+      <section class="rubrique" id="incertitudes">
+        <details>
+          <summary class="rubrique-tete">
+            <div>
+              <p class="kicker kicker--section">Method</p>
+              <h2 class="titre-rubrique">Uncertain Points &amp; Limits</h2>
+            </div>
+            <span class="rubrique-etat"><span class="etat-afficher">Show</span><span class="etat-masquer">Hide</span></span>
+          </summary>
+          <div class="corps incertitudes-liste">
+            <ul>
+              <li><strong>Licence-plate motto (“Maîtres chez nous”)</strong>: this was a personal wish expressed in an interview by Paul St-Pierre Plamondon; the SAAQ says it has received no formal request.</li>
+              <li><strong>Visit to France (mid-January 2027)</strong>: the January 14 date for the meeting with Emmanuel Macron is reported as expected by The Canadian Press / Le Devoir and remains subject to final protocol.</li>
+              <li><strong>Québec Twitch &amp; Courts</strong>: Christmas week was quiet for major Québec Twitch event announcements and constitutional court rulings; we state this plainly rather than padding the sections.</li>
+              <li><strong>Small Québec YouTubers to Discover</strong>: all 18 featured channels had fewer than 50,000 subscribers when checked directly on YouTube on December 27, 2026; counts change daily.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+
+      <aside class="avertissement" id="avertissement-ia" aria-label="AI Notice">
+        <span class="avertissement-label">AI Notice</span>
+        This edition of <em>Bob’s Report</em> was gathered, verified and written by an AI assistant from public sources consulted on December 27, 2026. Every link was opened to verify the facts cited; despite this care, errors or later developments remain possible. Facts and sources are kept strictly separate from the poetic opinion column.
+      </aside>
+
+      <section class="mot-de-la-fin" id="mot-de-la-fin" aria-label="Final word">
+        <h2>Final word</h2>
+        <p>An eventful Christmas week: rain and outages tested rivers and patience, while the debate over our motto reminded us that a country is never built without listening to everyone who shares this land.</p>
+        <p>Thank you for reading, questioning and keeping the conversation alive as 2026 draws to a close. See you next week as we step into 2027 together!</p>
+        <p class="signature">— Bob</p>
+      </section>
+    </main>
+
+    <!-- site-pager:debut -->
+<nav class="vol-pager" aria-label="Previous and next volumes"><a rel="prev" href="../editions/vol-3-2026-12-19-en.html">← Vol. 3, Dec. 19, 2026</a><span class="manque"></span></nav>
+<!-- site-pager:fin -->
+<footer class="pied">
+      <p>Bob’s Report</p>
+      <p>Vol. 4 · December 26, 2026</p>
+      <p class="cloture">Respect, observe, preserve</p>
+    </footer>
+<!-- site-joindre:debut -->
+<section class="nous-joindre" aria-labelledby="nous-joindre-titre"><h2 id="nous-joindre-titre">Nous joindre</h2><p>Si vous avez un article que vous voulez publier, ou des corrections et des suggestions à faire, envoyez un courriel à l’adresse suivante.</p><p class="nous-joindre-coord"><a class="nous-joindre-courriel" href="mailto:bobplume@courriel.com">bobplume@courriel.com</a><a class="nous-joindre-x" href="https://x.com/robertplume" rel="noopener noreferrer">@robertplume</a></p></section>
+<!-- site-joindre:fin -->
+
+</div>
+<!-- site-haut:debut -->
+<button type="button" class="back-top" hidden>Top</button>
+<!-- site-haut:fin -->
+<!-- art-boutons:debut -->
+<style>
+/* Boutons sous chaque article : copier le lien et J’aime. */
+.art-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.7rem 0 .1rem;clear:both}
+.art-actions .art-btn{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  min-height:44px;min-width:44px;padding:.3rem .7rem;margin:0;
+  border:1px solid #001F6B;border-radius:3px;background:transparent;color:#001F6B;
+  font-family:"Source Sans 3","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:.85rem;font-weight:600;line-height:1.2;
+  cursor:pointer;box-shadow:none;-webkit-appearance:none;appearance:none;text-decoration:none}
+.art-actions .art-btn:hover{background:rgba(0,31,107,.08);color:#0043F0;border-color:#0043F0}
+.art-actions .art-btn:focus-visible{outline:3px solid #6E4E00;outline-offset:2px}
+.art-actions .art-ico{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.art-actions .art-coeur{fill:none}
+.art-actions .art-jaime[aria-pressed="true"]{background:#001F6B;color:#E1E2E4;border-color:#001F6B}
+.art-actions .art-jaime[aria-pressed="true"]:hover{background:#001F6B;color:#fff}
+.art-actions .art-jaime[aria-pressed="true"] .art-coeur{fill:currentColor}
+.art-actions .art-compte{font-variant-numeric:tabular-nums;min-width:1ch}
+.art-actions .art-partage.is-copie{border-color:#6E4E00;color:#6E4E00}
+.art-actions .art-statut{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.en-bref-item .art-actions{margin-top:.45rem}
+.en-bref-item .art-actions .art-btn{font-size:.8rem;padding:.25rem .55rem}
+.liens-art .art-actions{display:inline-flex;margin:.15rem 0 0 .1rem;vertical-align:middle}
+.liens-art .art-actions .art-btn{min-height:40px;font-size:.82rem}
+@media (prefers-reduced-motion:no-preference){.art-actions .art-btn{transition:background-color .15s,color .15s}}
+@media print{.art-actions{display:none!important}}
+</style>
+<script>
+/* Boutons sous chaque article : copier le lien (ou partager sur mobile) et J’aime (événements GoatCounter). */
+(function () {
+  "use strict";
+  var SITE = "https://bobplume.github.io/le-rapport-de-bob/";
+  var GC = "https://bobplume.goatcounter.com/counter/";
+  var PREFIXE = "bob-jaime:";
+  var T = {
+    fr: { copier: "Copier le lien", copie: "Lien copié !", echec: "Copie impossible",
+          copierAria: "Copier le lien de l’article : ", jaime: "J’aime",
+          jaimeAria: "J’aime l’article : ", aimeAria: "Vous aimez déjà cet article : ", n1: " mention J’aime", n: " mentions J’aime" },
+    en: { copier: "Copy link", copie: "Link copied!", echec: "Couldn’t copy",
+          copierAria: "Copy link to article: ", jaime: "Like",
+          jaimeAria: "Like this article: ", aimeAria: "You already like this article: ", n1: " like", n: " likes" }
+  };
+  var ICO_LIEN = '<svg class="art-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>';
+  var ICO_COEUR = '<svg class="art-ico art-coeur" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg>';
+
+  function lire(cle) { try { return window.localStorage.getItem(cle); } catch (e) { return null; } }
+  function ecrire(cle, v) { try { window.localStorage.setItem(cle, v); } catch (e) {} }
+
+  /* ---------- Copier le lien ---------- */
+  function lienArticle(ancre, chemin) {
+    /* Toujours l’URL publique de l’édition (balise canonical), même en aperçu local. */
+    var base = "";
+    if (chemin) {
+      base = SITE + chemin.replace(/^\.?\//, "");
+    } else {
+      var c = document.querySelector('link[rel="canonical"]');
+      if (c && c.href) base = c.href;
+      else if (/^https?:$/.test(location.protocol)) base = location.origin + location.pathname;
+      else base = SITE + location.pathname.split("/").slice(-2).join("/");
+    }
+    base = base.split("#")[0].split("?")[0];
+    return base + "#" + ancre;
+  }
+  function copierTexte(txt) {
+    return new Promise(function (ok, ko) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext !== false) {
+        navigator.clipboard.writeText(txt).then(ok, function () { copierSecours(txt) ? ok() : ko(); });
+      } else {
+        copierSecours(txt) ? ok() : ko();
+      }
+    });
+  }
+  function copierSecours(txt) {
+    var ta = document.createElement("textarea");
+    ta.value = txt; ta.setAttribute("readonly", ""); ta.setAttribute("aria-hidden", "true");
+    ta.style.position = "fixed"; ta.style.top = "0"; ta.style.left = "-9999px"; ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    var actif = document.activeElement;
+    var ok = false;
+    try { ta.select(); ta.setSelectionRange(0, txt.length); ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    if (actif && actif.focus) { try { actif.focus(); } catch (e) {} }
+    return ok;
+  }
+  function estMobile() {
+    try { return !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches); } catch (e) { return false; }
+  }
+  function annoncer(bloc, msg) {
+    var s = bloc.querySelector(".art-statut");
+    if (s) { s.textContent = ""; setTimeout(function () { s.textContent = msg; }, 30); }
+  }
+  function confirmer(btn, bloc, t, msg) {
+    var lab = btn.querySelector(".art-partage-txt");
+    if (btn._minuteur) clearTimeout(btn._minuteur);
+    if (lab) lab.textContent = msg;
+    btn.classList.toggle("is-copie", msg === t.copie);
+    annoncer(bloc, msg);
+    btn._minuteur = setTimeout(function () {
+      if (lab) lab.textContent = t.copier;
+      btn.classList.remove("is-copie");
+    }, 2000);
+  }
+  function surPartage(btn) {
+    var bloc = btn.closest(".art-actions");
+    var t = T[bloc.getAttribute("data-langue") === "en" ? "en" : "fr"];
+    var url = lienArticle(bloc.getAttribute("data-ancre"), bloc.getAttribute("data-chemin"));
+    var titre = bloc.getAttribute("data-titre") || document.title;
+    var copier = function () {
+      copierTexte(url).then(function () { confirmer(btn, bloc, t, t.copie); },
+                           function () { confirmer(btn, bloc, t, t.echec); });
+    };
+    if (estMobile() && typeof navigator.share === "function") {
+      var p;
+      try { p = navigator.share({ title: titre, url: url }); } catch (e) { p = null; }
+      if (p && p.then) {
+        p.then(function () {}, function (err) { if (!err || err.name !== "AbortError") copier(); });
+        return;
+      }
+    }
+    copier();
+  }
+
+  /* ---------- J’aime ---------- */
+  var compteurPublic = null; /* promesse : true si l’API publique répond, false sinon */
+  function apiPubliqueActive() {
+    if (compteurPublic) return compteurPublic;
+    compteurPublic = new Promise(function (res) {
+      if (typeof fetch !== "function") { res(false); return; }
+      fetch(GC + "TOTAL.json", { credentials: "omit" })
+        .then(function (r) { res(!!r.ok); }, function () { res(false); });
+    });
+    return compteurPublic;
+  }
+  function nombre(v) {
+    var n = parseInt(String(v == null ? "" : v).replace(/[^\d]/g, ""), 10);
+    return isNaN(n) ? null : n;
+  }
+  function lireCompteur(chemin) {
+    return fetch(GC + encodeURIComponent(chemin) + ".json", { credentials: "omit" }).then(function (r) {
+      if (r.status === 404) return 0; /* aucun événement encore enregistré */
+      if (!r.ok) return null;
+      return r.json().then(function (j) { return nombre(j && j.count); }, function () { return null; });
+    }, function () { return null; });
+  }
+  function cleLike(bloc) { return PREFIXE + bloc.getAttribute("data-edition") + "/" + bloc.getAttribute("data-ancre"); }
+  function cheminLike(bloc) { return "like/" + bloc.getAttribute("data-edition") + "/" + bloc.getAttribute("data-ancre"); }
+  function afficherJaime(bloc) {
+    var btn = bloc.querySelector(".art-jaime");
+    if (!btn) return;
+    var t = T[bloc.getAttribute("data-langue") === "en" ? "en" : "fr"];
+    var aime = lire(cleLike(bloc)) === "1" || !!bloc._aimeSansStockage;
+    var distant = bloc._distant;
+    var n = (typeof distant === "number") ? Math.max(distant, aime ? 1 : 0) : (aime ? 1 : 0);
+    if (bloc._plus) n += bloc._plus;
+    btn.setAttribute("aria-pressed", aime ? "true" : "false");
+    var c = btn.querySelector(".art-compte");
+    if (c) c.textContent = String(n);
+    var titre = bloc.getAttribute("data-titre") || "";
+    btn.setAttribute("aria-label", (aime ? t.aimeAria : t.jaimeAria) + titre + " (" + n + (n > 1 ? t.n : t.n1) + ")");
+  }
+  function chargerCompteur(bloc) {
+    apiPubliqueActive().then(function (actif) {
+      if (!actif) { bloc._distant = null; afficherJaime(bloc); return; }
+      lireCompteur(cheminLike(bloc)).then(function (n) { bloc._distant = n; afficherJaime(bloc); });
+    });
+  }
+  function surJaime(btn) {
+    var bloc = btn.closest(".art-actions");
+    var cle = cleLike(bloc);
+    if (lire(cle) === "1" || bloc._aimeSansStockage) { afficherJaime(bloc); return; } /* une seule mention par navigateur */
+    ecrire(cle, "1");
+    if (lire(cle) !== "1") bloc._aimeSansStockage = true;
+    var avant = (typeof bloc._distant === "number") ? bloc._distant : 0;
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({ path: cheminLike(bloc), title: "J’aime · " + (bloc.getAttribute("data-titre") || bloc.getAttribute("data-ancre")), event: true });
+      }
+    } catch (e) { /* bloqueur de pub ou GoatCounter absent : le J’aime reste local */ }
+    if (typeof bloc._distant === "number" && bloc._distant === avant) bloc._plus = 1;
+    afficherJaime(bloc);
+  }
+
+  /* ---------- Mise en place ---------- */
+  function boutonsTimeline(li, a) {
+    if (li.querySelector(".art-actions")) return;
+    var url = a.langue === "en" && a.url_en && li.querySelector('a.langue-art[lang="en"]') ? a.url_en : (a.url || "");
+    var i = url.indexOf("#");
+    if (i < 0) return;
+    var chemin = url.slice(0, i), ancre = url.slice(i + 1);
+    var lang = a.langue === "en" ? "en" : "fr";
+    var t = T[lang];
+    var span = document.createElement("span");
+    span.className = "art-actions art-actions-tl";
+    span.setAttribute("data-ancre", ancre);
+    span.setAttribute("data-chemin", chemin);
+    span.setAttribute("data-langue", lang);
+    span.setAttribute("data-titre", a.titre || "");
+    span.innerHTML = '<button type="button" class="art-btn art-partage">' + ICO_LIEN +
+      '<span class="art-partage-txt">' + t.copier + '</span></button><span class="art-statut" role="status" aria-live="polite"></span>';
+    span.querySelector(".art-partage").setAttribute("aria-label", t.copierAria + (a.titre || ""));
+    var liens = li.querySelector(".liens-art");
+    (liens || li).appendChild(span);
+  }
+  function brancherTimeline() {
+    var cont = document.getElementById("axe-articles");
+    var data = document.getElementById("articles-data");
+    if (!cont || !data) return;
+    var arts = [];
+    try { var j = JSON.parse(data.textContent); arts = j.articles || j || []; } catch (e) { arts = []; }
+    var index = {};
+    arts.forEach(function (a) { if (a.url) index[a.url] = a; if (a.url_en) index[a.url_en] = a; });
+    var garnir = function () {
+      var liens = cont.querySelectorAll("a.titre-art");
+      for (var k = 0; k < liens.length; k++) {
+        var a = index[liens[k].getAttribute("href")];
+        var li = liens[k].closest("li");
+        if (a && li) { try { boutonsTimeline(li, a); } catch (e) {} }
+      }
+    };
+    garnir();
+    if (window.MutationObserver) new MutationObserver(garnir).observe(cont, { childList: true, subtree: true });
+  }
+  function init() {
+    var blocs = document.querySelectorAll(".art-actions");
+    for (var i = 0; i < blocs.length; i++) afficherJaime(blocs[i]);
+    for (var k = 0; k < blocs.length; k++) if (blocs[k].querySelector(".art-jaime")) chargerCompteur(blocs[k]);
+    document.addEventListener("click", function (ev) {
+      var el = ev.target && ev.target.closest ? ev.target.closest(".art-actions .art-btn") : null;
+      if (!el) return;
+      ev.preventDefault();
+      try {
+        if (el.classList.contains("art-partage")) surPartage(el);
+        else if (el.classList.contains("art-jaime")) surJaime(el);
+      } catch (e) {}
+    });
+    if (document.body.classList.contains("page-timeline")) brancherTimeline();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+<!-- art-boutons:fin -->
+<!-- goatcounter:debut -->
+<script data-goatcounter="https://bobplume.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- goatcounter:fin -->
+</body>
+</html>
